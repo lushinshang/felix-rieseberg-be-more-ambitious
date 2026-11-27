@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 960" width="540" height="960" role="img" font-family='"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif'>
+<title>季度業務檢討一層層往上（示意）</title>
+<desc>本文整理的示意，依講者 11:22–12:47 與 14:45 的說法：同一份季度業務檢討，往上問為什麼要做這件事，會得到四個不同的任務。由下往上第一階是更新範本和數字；第二階是上一季變了什麼、為什麼；第三階是開會決定資金與資源放哪裡；第四階是分配資金、資源與人力，讓模型建立替代方法。最上方一條虛線是天花板：只說去賺錢，目前還不太行得通。</desc>
+<rect width="540" height="960" fill="#f9f7f4" data-ignore="1"/>
+<text x="40" y="92" font-size="32" fill="#1f2430" font-weight="700">季度業務檢討</text>
+<text x="40" y="192" font-size="24" fill="#5a606d">天花板：只說去賺錢，目前還不太行得通</text>
+<line x1="40" y1="214" x2="500" y2="214" stroke="#5a606d" stroke-width="3" stroke-dasharray="10 8"/>
+<rect x="96" y="676" width="404" height="96" rx="12" fill="#f4ede4" stroke="#d9b89c" stroke-width="1.5" data-box="step1"/>
+<text x="118" y="733.0" font-size="24" fill="#1f2430" data-in="step1">更新範本和數字</text>
+<rect x="128" y="552" width="372" height="96" rx="12" fill="#f2e3d6" stroke="#d9b89c" stroke-width="1.5" data-box="step2"/>
+<text x="150" y="609.0" font-size="24" fill="#1f2430" data-in="step2">上一季變了什麼、為什麼</text>
+<rect x="160" y="428" width="340" height="96" rx="12" fill="#efd8c6" stroke="#d9b89c" stroke-width="1.5" data-box="step3"/>
+<text x="182" y="485.0" font-size="24" fill="#1f2430" data-in="step3">開會決定資金與資源放哪裡</text>
+<rect x="192" y="272" width="308" height="128" rx="12" fill="#ebcbb3" stroke="#d9b89c" stroke-width="1.5" data-box="step4"/>
+<text x="214" y="324" font-size="24" fill="#1f2430" data-in="step4"><tspan x="214" dy="0">分配資金、資源與人力，</tspan><tspan x="214" dy="36.0">讓模型建立替代方法</tspan></text>
+<line x1="60.0" y1="800.0" x2="60.0" y2="308.0" stroke="#a84d24" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 9"/>
+<path d="M60.0 290.0 L70.0 308.0 L50.0 308.0 Z" fill="#a84d24"/>
+<text x="40" y="856" font-size="24" fill="#a84d24" font-weight="700">往上問：為什麼要做這件事？</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 960" width="540" height="960" role="img" font-family='"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif'>
+<title>數學這五年（示意）</title>
+<desc>本文整理的示意，依講者 04:14–06:56 的說法，用詞照他的說法。橫軸依年份等比例排列四個節點：2021，GSM8K 小學數學題，GPT-3 大約解出 30%；2024，數學奧林匹亞銀牌水準，專門訓練的模型；2025，數學奧林匹亞金牌標準，通用模型；2026，Jacobian 猜想的反例。另以括號標示講者概括：大約 5 年。四個節點會由早到晚依序亮起一次後停住；系統設定減少動態時直接顯示全部亮起的畫面。</desc>
+<style>.lit{animation:lit 6s ease-out both}.l1{animation-delay:.4s}.l2{animation-delay:1.6s}.l3{animation-delay:2.8s}.l4{animation-delay:4s}@keyframes lit{0%{opacity:0}20%{opacity:1}100%{opacity:1}}@media (prefers-reduced-motion: reduce){.lit{animation:none;opacity:1}}</style>
+<rect width="540" height="960" fill="#f9f7f4" data-ignore="1"/>
+<text x="40" y="60" font-size="32" fill="#1f2430" font-weight="700">數學這五年</text>
+<line x1="96" y1="170" x2="96" y2="910" stroke="#ddd4c6" stroke-width="4" stroke-linecap="round"/>
+<line x1="89" y1="336" x2="103" y2="336" stroke="#ddd4c6" stroke-width="3" stroke-linecap="round"/>
+<line x1="89" y1="472" x2="103" y2="472" stroke="#ddd4c6" stroke-width="3" stroke-linecap="round"/>
+<path d="M60 200 H48 V880 H60" fill="none" stroke="#5a606d" stroke-width="2" stroke-linejoin="round"/>
+<text x="40" y="104" font-size="24" fill="#5a606d">講者概括：大約 5 年</text>
+<line x1="108" y1="200" x2="132" y2="200" stroke="#ddd4c6" stroke-width="2.5"/>
+<rect x="132" y="138.0" width="368" height="124" rx="14" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="y2021"/>
+<text x="152" y="176.0" font-size="28" fill="#a84d24" font-weight="700" data-in="y2021">2021</text>
+<text x="152" y="214.0" font-size="24" fill="#1f2430" data-in="y2021">GSM8K 小學數學題</text>
+<text x="152" y="248.0" font-size="24" fill="#5a606d" data-in="y2021">GPT-3 大約解出 30%</text>
+<circle cx="96" cy="200" r="12" fill="#fffdfa" stroke="#5a606d" stroke-width="2.5" data-year="2021"/>
+<g class="lit l1"><circle cx="96" cy="200" r="23" fill="none" stroke="#a84d24" stroke-opacity=".35" stroke-width="4"/><circle cx="96" cy="200" r="12" fill="#a84d24"/></g>
+<line x1="108" y1="608" x2="132" y2="608" stroke="#ddd4c6" stroke-width="2.5"/>
+<rect x="132" y="546.0" width="368" height="124" rx="14" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="y2024"/>
+<text x="152" y="584.0" font-size="28" fill="#a84d24" font-weight="700" data-in="y2024">2024</text>
+<text x="152" y="622.0" font-size="24" fill="#1f2430" data-in="y2024">數學奧林匹亞銀牌水準</text>
+<text x="152" y="656.0" font-size="24" fill="#5a606d" data-in="y2024">專門訓練的模型</text>
+<circle cx="96" cy="608" r="12" fill="#fffdfa" stroke="#5a606d" stroke-width="2.5" data-year="2024"/>
+<g class="lit l2"><circle cx="96" cy="608" r="23" fill="none" stroke="#a84d24" stroke-opacity=".35" stroke-width="4"/><circle cx="96" cy="608" r="12" fill="#a84d24"/></g>
+<line x1="108" y1="744" x2="132" y2="744" stroke="#ddd4c6" stroke-width="2.5"/>
+<rect x="132" y="682.0" width="368" height="124" rx="14" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="y2025"/>
+<text x="152" y="720.0" font-size="28" fill="#a84d24" font-weight="700" data-in="y2025">2025</text>
+<text x="152" y="758.0" font-size="24" fill="#1f2430" data-in="y2025">數學奧林匹亞金牌標準</text>
+<text x="152" y="792.0" font-size="24" fill="#5a606d" data-in="y2025">通用模型</text>
+<circle cx="96" cy="744" r="12" fill="#fffdfa" stroke="#5a606d" stroke-width="2.5" data-year="2025"/>
+<g class="lit l3"><circle cx="96" cy="744" r="23" fill="none" stroke="#a84d24" stroke-opacity=".35" stroke-width="4"/><circle cx="96" cy="744" r="12" fill="#a84d24"/></g>
+<line x1="108" y1="880" x2="132" y2="880" stroke="#ddd4c6" stroke-width="2.5"/>
+<rect x="132" y="818.0" width="368" height="124" rx="14" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="y2026"/>
+<text x="152" y="868.0" font-size="28" fill="#a84d24" font-weight="700" data-in="y2026">2026</text>
+<text x="152" y="910.0" font-size="24" fill="#1f2430" data-in="y2026">Jacobian 猜想的反例</text>
+<circle cx="96" cy="880" r="12" fill="#fffdfa" stroke="#5a606d" stroke-width="2.5" data-year="2026"/>
+<g class="lit l4"><circle cx="96" cy="880" r="23" fill="none" stroke="#a84d24" stroke-opacity=".35" stroke-width="4"/><circle cx="96" cy="880" r="12" fill="#a84d24"/></g>
+</svg>

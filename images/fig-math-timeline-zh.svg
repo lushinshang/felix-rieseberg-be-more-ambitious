@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" font-family='"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif'>
+<title>數學這五年（示意）</title>
+<desc>本文整理的示意，依講者 04:14–06:56 的說法，用詞照他的說法。橫軸依年份等比例排列四個節點：2021，GSM8K 小學數學題，GPT-3 大約解出 30%；2024，數學奧林匹亞銀牌水準，專門訓練的模型；2025，數學奧林匹亞金牌標準，通用模型；2026，Jacobian 猜想的反例。另以括號標示講者概括：大約 5 年。四個節點會由早到晚依序亮起一次後停住；系統設定減少動態時直接顯示全部亮起的畫面。</desc>
+<style>.lit{animation:lit 6s ease-out both}.l1{animation-delay:.4s}.l2{animation-delay:1.6s}.l3{animation-delay:2.8s}.l4{animation-delay:4s}@keyframes lit{0%{opacity:0}20%{opacity:1}100%{opacity:1}}@media (prefers-reduced-motion: reduce){.lit{animation:none;opacity:1}}</style>
+<rect width="960" height="540" fill="#f9f7f4" data-ignore="1"/>
+<text x="48" y="66" font-size="30" fill="#1f2430" font-weight="700">數學這五年</text>
+<line x1="64" y1="264" x2="856" y2="264" stroke="#ddd4c6" stroke-width="4" stroke-linecap="round"/>
+<line x1="244" y1="257" x2="244" y2="271" stroke="#ddd4c6" stroke-width="3" stroke-linecap="round"/>
+<line x1="388" y1="257" x2="388" y2="271" stroke="#ddd4c6" stroke-width="3" stroke-linecap="round"/>
+<line x1="100" y1="276" x2="100" y2="320" stroke="#ddd4c6" stroke-width="2.5"/>
+<rect x="40" y="320" width="264" height="118" rx="14" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="y2021"/>
+<text x="60" y="358" font-size="26" fill="#a84d24" font-weight="700" data-in="y2021">2021</text>
+<text x="60" y="392" font-size="22" fill="#1f2430" data-in="y2021">GSM8K 小學數學題</text>
+<text x="60" y="422" font-size="22" fill="#5a606d" data-in="y2021">GPT-3 大約解出 30%</text>
+<circle cx="100" cy="264" r="12" fill="#fffdfa" stroke="#5a606d" stroke-width="2.5" data-year="2021"/>
+<g class="lit l1"><circle cx="100" cy="264" r="23" fill="none" stroke="#a84d24" stroke-opacity=".35" stroke-width="4"/><circle cx="100" cy="264" r="12" fill="#a84d24"/></g>
+<line x1="532" y1="216" x2="532" y2="252" stroke="#ddd4c6" stroke-width="2.5"/>
+<rect x="352" y="98" width="264" height="118" rx="14" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="y2024"/>
+<text x="372" y="136" font-size="26" fill="#a84d24" font-weight="700" data-in="y2024">2024</text>
+<text x="372" y="170" font-size="22" fill="#1f2430" data-in="y2024">數學奧林匹亞銀牌水準</text>
+<text x="372" y="200" font-size="22" fill="#5a606d" data-in="y2024">專門訓練的模型</text>
+<circle cx="532" cy="264" r="12" fill="#fffdfa" stroke="#5a606d" stroke-width="2.5" data-year="2024"/>
+<g class="lit l2"><circle cx="532" cy="264" r="23" fill="none" stroke="#a84d24" stroke-opacity=".35" stroke-width="4"/><circle cx="532" cy="264" r="12" fill="#a84d24"/></g>
+<line x1="676" y1="276" x2="676" y2="320" stroke="#ddd4c6" stroke-width="2.5"/>
+<rect x="544" y="320" width="264" height="118" rx="14" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="y2025"/>
+<text x="564" y="358" font-size="26" fill="#a84d24" font-weight="700" data-in="y2025">2025</text>
+<text x="564" y="392" font-size="22" fill="#1f2430" data-in="y2025">數學奧林匹亞金牌標準</text>
+<text x="564" y="422" font-size="22" fill="#5a606d" data-in="y2025">通用模型</text>
+<circle cx="676" cy="264" r="12" fill="#fffdfa" stroke="#5a606d" stroke-width="2.5" data-year="2025"/>
+<g class="lit l3"><circle cx="676" cy="264" r="23" fill="none" stroke="#a84d24" stroke-opacity=".35" stroke-width="4"/><circle cx="676" cy="264" r="12" fill="#a84d24"/></g>
+<line x1="820" y1="216" x2="820" y2="252" stroke="#ddd4c6" stroke-width="2.5"/>
+<rect x="648" y="98" width="264" height="118" rx="14" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="y2026"/>
+<text x="668" y="144" font-size="26" fill="#a84d24" font-weight="700" data-in="y2026">2026</text>
+<text x="668" y="184" font-size="22" fill="#1f2430" data-in="y2026">Jacobian 猜想的反例</text>
+<circle cx="820" cy="264" r="12" fill="#fffdfa" stroke="#5a606d" stroke-width="2.5" data-year="2026"/>
+<g class="lit l4"><circle cx="820" cy="264" r="23" fill="none" stroke="#a84d24" stroke-opacity=".35" stroke-width="4"/><circle cx="820" cy="264" r="12" fill="#a84d24"/></g>
+<path d="M100 458 V470 H336.0" fill="none" stroke="#5a606d" stroke-width="2" stroke-linejoin="round"/>
+<path d="M584.0 470 H820 V458" fill="none" stroke="#5a606d" stroke-width="2" stroke-linejoin="round"/>
+<text x="460.0" y="478" font-size="22" fill="#5a606d" text-anchor="middle">講者概括：大約 5 年</text>
+</svg>

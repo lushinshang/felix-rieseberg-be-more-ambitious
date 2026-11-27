@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 960" width="540" height="960" role="img" font-family='"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif'>
+<title>野心的四個面向（示意）</title>
+<desc>本文整理的示意，依講者 09:34–10:28 的說法：中心是一件任務，向四個方向延伸。往前是速度，同樣的事更快，以淡灰虛線呈現並標示本場跳過；往上是高度，任務背後的目標；往下是深度，用專家的工具與方法；往左右兩側展開是廣度，引進更多領域。各支等長，長短不代表重要性或成效，也沒有先後編號。</desc>
+<rect width="540" height="960" fill="#f9f7f4" data-ignore="1"/>
+<line x1="270" y1="182" x2="270" y2="236" stroke="#ddd4c6" stroke-width="3"/>
+<circle cx="270" cy="116" r="66" fill="#fffdfa" stroke="#1f2430" stroke-width="2.5" data-box="node"/>
+<text x="270" y="125" font-size="28" fill="#1f2430" font-weight="700" text-anchor="middle" data-in="node">一件任務</text>
+<rect x="40" y="236" width="460" height="160" rx="18" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="row-speed"/>
+<circle cx="108" cy="316.0" r="8" fill="#1f2430"/>
+<line x1="98.1" y1="325.9" x2="82.5" y2="341.5" stroke="#b3ada3" stroke-width="5" stroke-linecap="round" stroke-dasharray="3 9" data-arm="speed"/>
+<path d="M71.2 352.8 L76.2 335.1 L88.9 347.8 Z" fill="#b3ada3" data-arm="speed"/>
+<text x="186" y="284" font-size="28" fill="#626874" font-weight="700" data-in="row-speed">速度 speed</text>
+<text x="186" y="322" font-size="24" fill="#626874" data-in="row-speed">同樣的事更快</text>
+<rect x="186" y="336" width="128" height="46" rx="23" fill="#efece7" stroke="#b3ada3" stroke-width="1.5" data-box="skip-m"/>
+<text x="250.0" y="367" font-size="24" fill="#626874" text-anchor="middle" data-in="skip-m">本場跳過</text>
+<rect x="40" y="412" width="460" height="160" rx="18" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="row-altitude"/>
+<circle cx="108" cy="492.0" r="8" fill="#1f2430"/>
+<line x1="108.0" y1="478.0" x2="108.0" y2="456.0" stroke="#a84d24" stroke-width="5" stroke-linecap="round" data-arm="altitude"/>
+<path d="M108.0 440.0 L117.0 456.0 L99.0 456.0 Z" fill="#a84d24" data-arm="altitude"/>
+<text x="186" y="478" font-size="28" fill="#a84d24" font-weight="700" data-in="row-altitude">高度 altitude</text>
+<text x="186" y="520" font-size="24" fill="#1f2430" data-in="row-altitude">任務背後的目標</text>
+<rect x="40" y="588" width="460" height="160" rx="18" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="row-depth"/>
+<circle cx="108" cy="668.0" r="8" fill="#1f2430"/>
+<line x1="108.0" y1="682.0" x2="108.0" y2="704.0" stroke="#2c5a80" stroke-width="5" stroke-linecap="round" data-arm="depth"/>
+<path d="M108.0 720.0 L99.0 704.0 L117.0 704.0 Z" fill="#2c5a80" data-arm="depth"/>
+<text x="186" y="654" font-size="28" fill="#2c5a80" font-weight="700" data-in="row-depth">深度 depth</text>
+<text x="186" y="696" font-size="24" fill="#1f2430" data-in="row-depth">用專家的工具與方法</text>
+<rect x="40" y="764" width="460" height="160" rx="18" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="row-range"/>
+<circle cx="108" cy="844.0" r="8" fill="#1f2430"/>
+<line x1="94.0" y1="844.0" x2="72.0" y2="844.0" stroke="#336f4e" stroke-width="5" stroke-linecap="round" data-arm="range-l"/>
+<path d="M56.0 844.0 L72.0 835.0 L72.0 853.0 Z" fill="#336f4e" data-arm="range-l"/>
+<line x1="122.0" y1="844.0" x2="144.0" y2="844.0" stroke="#336f4e" stroke-width="5" stroke-linecap="round" data-arm="range-r"/>
+<path d="M160.0 844.0 L144.0 853.0 L144.0 835.0 Z" fill="#336f4e" data-arm="range-r"/>
+<text x="186" y="830" font-size="28" fill="#336f4e" font-weight="700" data-in="row-range">廣度 range</text>
+<text x="186" y="872" font-size="24" fill="#1f2430" data-in="row-range">引進更多領域</text>
+</svg>

@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230f7b6c%27/%3E%3Cpath d=%27M12 46 26 30l8 8 18-22%27 stroke=%27white%27 stroke-width=%277%27 fill=%27none%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
+<title>&quot;Be More Ambitious&quot;（非官方繁中譯文）</title>
+<meta name="description" content="Felix Rieseberg 在 Slush 2026 演講〈Be More Ambitious〉的全文繁體中文譯文，採臺灣用語；非官方翻譯（AI 模型翻譯與審查），依 YouTube 機器字幕並經 AI 聽音校對。">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="&quot;Be More Ambitious&quot;（非官方繁中譯文）">
+<meta property="og:description" content="Felix Rieseberg 在 Slush 2026 演講〈Be More Ambitious〉的全文繁體中文譯文，採臺灣用語；非官方翻譯（AI 模型翻譯與審查），依 YouTube 機器字幕並經 AI 聽音校對。">
+<meta property="og:image" content="https://lushinshang.github.io/felix-rieseberg-be-more-ambitious/images/og-hero.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="封面示意圖：米色方格紙上一條越往右越陡的赭紅曲線，下方一組指向四個方向的箭頭。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="&quot;Be More Ambitious&quot;（非官方繁中譯文）">
+<meta name="twitter:description" content="Felix Rieseberg 在 Slush 2026 演講〈Be More Ambitious〉的全文繁體中文譯文，採臺灣用語；非官方翻譯（AI 模型翻譯與審查），依 YouTube 機器字幕並經 AI 聽音校對。">
+<meta name="twitter:image" content="https://lushinshang.github.io/felix-rieseberg-be-more-ambitious/images/og-hero.jpg">
+<meta property="og:url" content="https://lushinshang.github.io/felix-rieseberg-be-more-ambitious/translation-zh.html">
+<style>
+:root{
+  --bg:#f9f7f4; --surface:#fffdf9; --ink:#1a1a1a; --muted:#5f5b54; --line:#e4dfd6;
+  --accent:#0f7b6c; --accent-ink:#0b5c51; --note:#f0ebe1; --code:#ece6d8; --link:#1f5f99;
+  --card:#fff6e8; --card-line:#e8c99a; --shadow:0 6px 24px rgba(40,30,10,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#1b1a18; --surface:#26241f; --ink:#ece8de; --muted:#aaa497; --line:#3a3730;
+    --accent:#4fc1ad; --accent-ink:#7fd6c6; --note:#2f2c25; --code:#33302a; --link:#8fbde8;
+    --card:#2d2820; --card-line:#5b4a30; --shadow:0 6px 24px rgba(0,0,0,.35);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;
+  font:17px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;letter-spacing:0}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#fff;padding:8px 14px;z-index:300}
+.skip:focus{left:8px;top:8px}
+nav.toc{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.toc ul{list-style:none;margin:0 auto;padding:0 16px;max-width:1120px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
+  white-space:nowrap;-webkit-overflow-scrolling:touch;min-height:52px;align-items:center}
+nav.toc ul::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-block;padding:8px 12px;border-radius:999px;color:var(--muted);text-decoration:none;font-size:14px;min-height:36px}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--note);color:var(--ink)}
+a{color:var(--link);overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.page{max-width:1120px;margin:0 auto;padding:0 20px 80px}
+header.hero{padding:56px 0 8px;text-align:center}
+.eyebrow{margin:0 0 8px;color:var(--accent-ink);font-weight:700;letter-spacing:0;font-size:14px}
+h1{margin:0 auto 14px;max-width:820px;font-size:clamp(1.7rem,1.2rem + 2vw,2.6rem);line-height:1.3;text-wrap:balance}
+.byline{margin:0 0 6px;color:var(--muted);font-size:14px}
+.video-link{margin:0 0 28px;font-size:14px}
+figure{margin:32px 0}
+figure img{display:block;width:100%;height:auto;aspect-ratio:var(--ar-d,16/9);object-fit:contain;border-radius:12px;
+  box-shadow:var(--shadow);background:var(--surface);cursor:zoom-in}
+@media (max-width:640px){figure picture img{aspect-ratio:var(--ar-m,9/16)}}
+@media (max-width:640px){figure.hero-figure picture img{max-width:300px;margin:0 auto}}
+figure.hero-figure{max-width:720px;margin-left:auto;margin-right:auto}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+p.figcap{margin:-18px auto 1.4em;text-align:center;font-size:14px;color:var(--muted)}
+figcaption{margin:10px auto 0;max-width:720px;font-size:14px;line-height:1.55;color:var(--muted);text-align:center}
+article{max-width:720px;margin:0 auto}
+article figure.section-figure{margin-left:50%;transform:translateX(-50%);width:min(860px,calc(100vw - 32px))}
+h2{margin:56px 0 12px;font-size:1.55rem;line-height:1.4;scroll-margin-top:72px;text-wrap:balance;
+  border-left:5px solid var(--accent);padding-left:14px;margin-left:-19px}
+h3{margin:36px 0 8px;font-size:1.2rem;line-height:1.45}
+p{margin:0 0 1.1em}
+ul,ol{margin:0 0 1.2em;padding-left:1.4em}
+li{margin:.35em 0}
+strong{font-weight:700}
+code{background:var(--code);padding:.1em .4em;border-radius:5px;font:0.9em ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-word}
+section.summary-card{background:var(--card);border:1px solid var(--card-line);border-radius:14px;padding:6px 22px 10px;margin:24px 0 8px;box-shadow:var(--shadow)}
+section.summary-card h2{margin:14px 0 8px;font-size:1.2rem;border-left:0;padding-left:0;margin-left:0}
+section.summary-card p{margin:0 0 .8em;font-size:16.5px}
+ol.takeaways{padding-left:1.6em}
+ol.takeaways li{margin:.8em 0;padding-left:.2em}
+ol.takeaways li::marker{color:var(--accent-ink);font-weight:700}
+ul.sources li{overflow-wrap:anywhere}
+aside.note{background:var(--note);border-left:4px solid var(--accent);border-radius:8px;padding:12px 16px;margin:0 0 1.6em;font-size:15px;color:var(--ink)}
+aside.note p,aside.note ul{margin:0 0 .6em}
+aside.note ul{padding-left:1.3em}
+figure.diagram{margin:28px 0}
+.mermaid-scroll{overflow-x:auto;max-width:100%;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;-webkit-overflow-scrolling:touch}
+.mermaid-scroll pre{margin:0;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre;color:var(--ink)}
+.mermaid-scroll svg{display:block;margin:0 auto;height:auto;max-width:100%}
+.table-scroll{overflow-x:auto;margin:0 0 1.6em;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.table-scroll table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px;line-height:1.55}
+.table-scroll th,.table-scroll td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.table-scroll th{background:var(--note);font-weight:700}
+.table-scroll tr:last-child td{border-bottom:0}
+.table-scroll td.k{font-weight:600;white-space:nowrap}
+.table-scroll td.nw{white-space:nowrap}
+.table-scroll.wide{margin-left:50%;transform:translateX(-50%);width:min(1040px,calc(100vw - 32px))}
+@media (max-width:640px){.table-scroll.wide{margin-left:0;transform:none;width:auto}}
+@media (max-width:640px){
+  .table-scroll{overflow-x:visible}
+  .table-scroll table{min-width:0}
+  .table-scroll thead{position:absolute;left:-9999px}
+  .table-scroll tr,.table-scroll td{display:block}
+  .table-scroll tr{padding:10px 12px;border-bottom:1px solid var(--line)}
+  .table-scroll tr:last-child{border-bottom:0}
+  .table-scroll td{padding:2px 0;border:0}
+  .table-scroll td.k{color:var(--accent-ink);white-space:normal}
+  .table-scroll td.nw{white-space:normal}
+  .table-scroll td::before{content:attr(data-label) "：";font-weight:700;color:var(--muted);font-size:13px}
+}
+
+p.lede{margin:0 auto 10px;max-width:760px;color:var(--muted);font-size:16px;line-height:1.65}
+footer{max-width:720px;margin:64px auto 0;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.lightbox{display:none;position:fixed;inset:0;z-index:200;background:rgba(20,18,14,.9);align-items:center;justify-content:center;padding:24px}
+.lightbox.is-open{display:flex}
+.lightbox img{max-width:96vw;max-height:90vh;width:auto;height:auto;border-radius:8px;box-shadow:0 12px 48px rgba(0,0,0,.5);background:#fff}
+.lightbox button{position:absolute;top:14px;right:14px;min-width:44px;min-height:44px;padding:8px 14px;border:0;border-radius:999px;
+  background:#fff;color:#222;font-size:15px;cursor:pointer}
+@media (max-width:760px){
+  h2{margin-left:0;border-left:0;padding-left:0;border-top:3px solid var(--accent);padding-top:10px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .page{padding:0 16px 64px}
+  header.hero{padding-top:36px}
+  h2{font-size:1.35rem}
+  section.summary-card{padding:4px 16px 8px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<nav class="toc" aria-label="章節導覽"><ul><li><a href="#sec-1" title="章節 1：開場：把照片變成 3D 場景（00:00）">1·00:00</a></li><li><a href="#sec-2" title="章節 2：進步比感覺的快：數學這五年（02:39）">2·02:39</a></li><li><a href="#sec-3" title="章節 3：野心要跟得上（07:00）">3·07:00</a></li><li><a href="#sec-4" title="章節 4：野心的四個面向（09:30）">4·09:30</a></li><li><a href="#sec-5" title="章節 5：高度：任務背後的目標（10:33）">5·10:33</a></li><li><a href="#sec-6" title="章節 6：深度：用頂尖專家的工具（15:16）">6·15:16</a></li><li><a href="#sec-7" title="章節 7：廣度：一次引進所有領域（20:30）">7·20:30</a></li><li><a href="#sec-8" title="章節 8：為將來的模型而做（22:57）">8·22:57</a></li><li><a href="#sec-9" title="章節 9：收尾：什麼叫不可能（26:34）">9·26:34</a></li></ul></nav>
+<div class="page">
+<header class="hero">
+<p class="eyebrow">全文譯本（非官方）</p>
+<h1>&quot;Be More Ambitious&quot;（非官方繁中譯文）</h1>
+<p class="lede">Felix Rieseberg 在 Slush 2026 的演講，Slush 頻道 2026-11-25 上傳，依 YouTube 機器字幕翻譯</p>
+<p class="byline">原影片：Slush，2026-11-25 上傳　譯本整理：2026-11-27</p>
+</header>
+<main id="main"><article>
+<aside class="note"><p>本頁為非官方繁體中文翻譯，由 AI 模型翻譯（agy Gemini 3.8 Flash，一批由 gpt-6-luna 完成）、Claude Sonnet 5.5 逐章修詞、Claude Opus 5.5 統一審查，未經人工逐句校對。底稿是 YouTube 機器字幕，英文已由 AI 依音訊校對（agy Gemini 4 Hydrogen 與本機 Whisper 一致才修改），但 AI 聽音不等於人工對照原音，可能有誤；少數聽不清的句子依語境意譯。章節為本頁自訂，原影片沒有章節。影片由 Slush 上傳，版權屬原權利人，僅供閱讀與研究；若有出入，以<a href="https://www.youtube.com/watch?v=ig6qrUzLd1c" target="_blank" rel="noopener noreferrer">原影片</a>為準。</p></aside>
+<hr>
+<h2 id="sec-1">章節 1：開場：把照片變成 3D 場景（00:00）</h2>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=0s" target="_blank" rel="noopener noreferrer">00:00</a> ［音樂］</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=5s" target="_blank" rel="noopener noreferrer">00:05</a> ［音樂］</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=13s" target="_blank" rel="noopener noreferrer">00:13</a> ［音樂］</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=22s" target="_blank" rel="noopener noreferrer">00:22</a> 哈囉。大家下午好。哈囉。哈囉、哈囉。嗨。我是 Felix。我是 Anthropic 的工程主管。我的團隊推出過像是 Claude Code、Claude Cowork，以及目前版本的 Claude Chat 等產品，希望你們很多人都在用。如果有，非常感謝你們。有，至少有一位。你們人真好。第二位。太好了，謝謝。很感謝大家今天前來。我今天想聊的，大體上是如何充分發揮模型的作用、如何充分發揮前沿智慧的潛力，</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=55s" target="_blank" rel="noopener noreferrer">00:55</a> 以及在我們身為個人、或者在打造新公司時，該如何實際善用模型賦予我們的能力。所以當我決定要來赫爾辛基（Helsinki）時，我最先做的事情之一，就是去了我最喜歡的網站之一，Unsplash，看了幾張我很喜歡的照片，想看看赫爾辛基是個什麼樣的地方？它長什麼樣子？對吧？像是我看到這張很美的照片，拍的是一大堆雪泥（slush）。我看到我們昨晚吃晚餐的那座圖書館的一張漂亮小照片。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=88s" target="_blank" rel="noopener noreferrer">01:28</a> 那是一個很棒的空間。我也看了這個美麗的水岸。而我過去幾個月的一個個人愛好，就是不斷稍微考驗一下 Claude，並根據它對空間感知的掌握程度、弄清楚模型內部在發生什麼事、3D 空間裡在發生什麼事，來某種程度上評測我們打造的最新模型。而我讓 Claude 做的事情，就是拿這些照片，基本上把它們重現成 3D 場景，這正是 Claude 現在相當擅長的事。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=121s" target="_blank" rel="noopener noreferrer">02:01</a> 這對我來說仍然非常神奇且令人印象深刻，因為這在很長一段時間裡都是模型不擅長的事情。它並沒有為了做這件事接受過特別訓練。它在我的電腦上也沒裝任何特別的 3D 工具。這正是那種過去真的很難做到、卻非常突然就變得可行的事，真的很酷、很令人興奮。你們在上面看到的這些場景，完全是由 Fable 5.2 生成的。它的運作方式就是我把照片給模型，然後說：嘿，我想要把這個做成 3D 場景。去動手做吧。而 Claude 夠聰明，能弄清楚模型的錯誤率是多少、真正的 3D 場景長什麼樣、有意思的東西該長什麼樣子。</p>
+<h2 id="sec-2">章節 2：進步比感覺的快：數學這五年（02:39）</h2>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=159s" target="_blank" rel="noopener noreferrer">02:39</a> 而我認為有時很容易忘記的一點，是我們已經進步了多少，對吧？像是我們目前已經到了 Opus 5.5。這是我們幾個月前發布的 Opus 4.6。這是 2 月時的前沿智慧。這些進步有多麼迅速、步調加快得有多快，以及大體上智慧進步了多少，對我來說真的完全不可思議。對我身為工程師來說，這倒不一定算新鮮事。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=193s" target="_blank" rel="noopener noreferrer">03:13</a> 我已經相當習慣模型在某些事情上比我更厲害的想法了，對吧？像身為寫程式的人，我現在完全相信 Claude 在工程方面比我更厲害。但我認為對大多數人來說，即使是在大型 AI 實驗室裡工作的人，可以說各種人都一樣，前沿的步調加快到底意味著什麼，真的很難內化理解，對吧？模型以更快的速度變得更強，究竟意味著什麼？這真的很難內化，結果就是很難配合它工作，也很難去思考：好，我要怎麼把這點融入我的工作？</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=226s" target="_blank" rel="noopener noreferrer">03:46</a> 在創立新公司時，我要怎麼把這點融入我的策略？當我打造預期要使用 AI 的產品時，我該如何看待這件事？這真的很難。而我常常喜歡做的事，就是提醒大家步調加快時到底是什麼樣子。關於程式設計與寫程式，大家已經談了很多。我認為我們不需要老調重彈，但我想帶大家簡短回顧一下前沿模型在數學領域的發展史，因為我認為這非常清楚地說明了步調加快是什麼樣子，以及即使它其實完全照著預期時程走，卻仍可能讓人非常意外。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=261s" target="_blank" rel="noopener noreferrer">04:21</a> 所以我們從 2021 年開始。我們迎來了一個叫做 GSM8K（小學數學 8K）的東西。這是一個如今赫赫有名的基準測試，包含大約 8,500 道數學題，任何中學生，比方說 10 歲的孩子，都應該能輕鬆解出。對吧？我們在 2021 年迎來了這個基準測試。這是其中的一道題目。也許大家腦袋裡已經差不多算出數字了，對吧？像是：足球隊踢了 22 場比賽。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=292s" target="_blank" rel="noopener noreferrer">04:52</a> 贏的場數比輸的多 8 場。他們贏了幾場？計算相當簡單，對吧？就是 22 加 8，再除以 2。正確答案是 15。當時的 GPT-3 非常自信地說正確答案是 22。總體來說，GPT-3 大約解出了這個基準測試的 30%，這意味著我們可以非常有把握地說，當時最強的模型之一在數學上還不如一般的小學生。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=323s" target="_blank" rel="noopener noreferrer">05:23</a> 而這種經驗並不罕見。我想我們當時都看過那些笑話，像是模型沒辦法正確做簡單的加法。我們也看過 strawberry 裡有幾個 r 之類的笑話，對吧？就像有些非常簡單的常見數學問題，模型卻解不出來。然後我們快轉到 2024 年，Google DeepMind 實際上憑藉專門訓練的模型 以及專門的數學 harness，首次在數學奧林匹亞拿下銀牌。那是相當大的一件事。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=354s" target="_blank" rel="noopener noreferrer">05:54</a> 雖然它是針對那個場合特別打造的，但那依然是，我想，整個產業大體上第一次醒過來，心想：噢，也許模型能做數學。這下有意思了。然後我們僅僅快轉一年，短短一年，通用模型就開始在數學奧林匹亞拿下金牌了，對吧？然後我們再快轉一年，來到今年 2026 年的 7 月，當時我的同事 Levent 成功解開了 Jacobian 猜想，並證偽了它在二維或更高維度的情形。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=386s" target="_blank" rel="noopener noreferrer">06:26</a> 這真的是件大事。這道數學難題在過去 86 年間一直懸而未決，可不是因為大家沒去嘗試，對吧？世界上最頂尖的數學家都曾試圖解開這個難題，卻無能為力。現在我們已經到了模型能解出來的階段。這真的很令人震驚，對吧？我們在這裡看到的是，模型大約花了 5 年的時間，就從基本上做不了任何數學，進展到推動人類在數學上的前沿。這發生得相當快，但除此之外，它完全照著預期時程走。</p>
+<h2 id="sec-3">章節 3：野心要跟得上（07:00）</h2>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=420s" target="_blank" rel="noopener noreferrer">07:00</a> 問題在於，如果你正在用 AI 打造產品或在工作中使用 AI，要內化這種步調並理解自己到底該怎麼應對，真的很難。我想每當我與我們產品的客戶交談時，外面仍然有相當多的人看著這種驚人的智慧，卻不太知道該拿它做什麼。順便說一下，我在這裡給你們的建議，絕非僅限於 Claude。只要你想，基本上可以將其套用到任何前沿模型上。但最主要的問題基本上在於，我們看到周遭所有人都在用 AI 做出非常驚人的事，</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=454s" target="_blank" rel="noopener noreferrer">07:34</a> 許多人有點卡在這裡，心想：我真的不知道該問這個聊天機器人什麼。我真的不知道該拿它做什麼。問題是，隨著步調加快，你的野心也需要跟上，對吧？我們需要擺脫「親愛的 Claude，法國首都在哪裡？」這種模式。那並不能真正帶我們走得很遠。那實際上意味著什麼還不是很具體，而我想給你們非常具體的步驟，讓你們用 AI 時更有野心。這顯然是說得容易做得難，因為這裡的智慧是非常參差不齊的。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=485s" target="_blank" rel="noopener noreferrer">08:05</a> 我們談的是「參差不齊的智慧前沿」，這其實意味著模型在某些領域具有極其驚人的能力，但在其他領域卻仍然相當糟糕。我敢肯定你們所有人對於 Claude 還不太擅長、還可以做得更好的事情，都有一些想法。等一下非常歡迎你們來告訴我，你們認為 Claude 應該在哪些方面做得更好。但真的很難內化，該怎麼面對一個有時候，仍然會寫出相當複雜又拙劣的句子，卻又不知怎麼地是你能用的最強數學家之一的模型。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=515s" target="_blank" rel="noopener noreferrer">08:35</a> 這很難去推敲思考。而在今年這個時間點，有趣的是每當我遇到真正用 Claude 做出驚人事情的人，我其實相當少會為模型能做到的事情感到佩服。我對模型正在做什麼有相當充分的了解。我們在模型訓練過程中某種程度上就看得出來。我們很清楚它在哪些方面正在變強。舉例來說，如果我告訴你們 Claude 非常擅長審閱大量資料，這其實沒那麼令人興奮。這其實相當無聊，對吧？但三週前，我遇到一位來自西班牙的產品經理，名叫 Pavel，他讓 Claude 去看一堆 NASA 關於行星的資料，然後問：我們有漏掉任何行星嗎？</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=554s" target="_blank" rel="noopener noreferrer">09:14</a> 結果事實證明，我們還真的漏了。他就這樣讓 Claude 發現了一顆新行星，這對我來說真的太神奇了。就是這種程度的野心，以及交給 Claude 看起來非常離譜的任務。當人用 AI 做出有意思的事時，讓我佩服的通常是人。</p>
+<h2 id="sec-4">章節 4：野心的四個面向（09:30）</h2>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=570s" target="_blank" rel="noopener noreferrer">09:30</a> 那麼，你到底該如何著手去做呢，對吧？我們要怎麼做？我是從四個不同的面向來思考這件事。第一個是速度（speed）。我認為速度是在場許多人都體會過的事情。任何也許用過 Claude Code 的人肯定都體會過，過去需要耗費大量時間的事情，現在可以非常快速地完成。目前 AI 領域的許多經濟價值都是在這裡體現的。我不認為這太有爭議，也不太有意思。我不打算談論速度。我們要直接切入更有意思的面向。第二個面向是高度（altitude）。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=601s" target="_blank" rel="noopener noreferrer">10:01</a> 這個想法是，我認為如果你想讓 AI 為你發揮最大優勢，你應該考慮任務背後的目標。我們會稍微聊聊這點。第三個面向是深度（depth），也就是你究竟該如何極其出色地執行任務？只是草率產出與真正做得極好之間，看起來有什麼差別？第四個面向則是廣度（range），也就是盡可能借鑒更多領域，引進你平常可能不會考慮的領域專業知識，但多虧了現代前沿模型，你其實可以將它們納入其中。</p>
+<h2 id="sec-5">章節 5：高度：任務背後的目標（10:33）</h2>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=633s" target="_blank" rel="noopener noreferrer">10:33</a> 那麼，我們要從高度開始談起。高度意味著你要認真思考某個任務背後的目標是什麼。如果你叫 Claude 做某件事，Claude 實際上做的是執行你對如何達成某個成果的最佳猜測。對吧？所以我再說一次。它執行的是你對如何達成某個成果的最佳猜測。而我建議大家做的是，去想一想：我為什麼要做我目前正在做的這件事？我究竟希望接下來會發生什麼事？</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=664s" target="_blank" rel="noopener noreferrer">11:04</a> 對吧？也就是目標背後的目標是什麼？我為什麼要叫 Claude 做我叫它做的那件事？這有點抽象，所以我們也許想把這點說得具體一點。想想看像季度業務檢討或募資簡報這麼無聊的事情，對吧？像是你要做某種簡報。針對這項任務，有一種很簡單的 AI 使用方式，就是你可能有一個範本，或者你有一份以前做過的簡報。你把那個交給模型，然後說：Claude，請幫我處理這份簡報，更新它。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=695s" target="_blank" rel="noopener noreferrer">11:35</a> 而 Claude 顯然就會替你完成這件事。它會直接進去，做出漂亮的投影片、更新數字，相當輕鬆地搞定所有這些事。但我想我們應該思考一下，我們一開始究竟為什麼要做這些簡報，對吧？舉季度業務檢討為例，我們真正想做的，其實是想弄清楚上一季發生了什麼變化，以及為什麼會改變？對吧？這往往就是我們想在這些簡報中收集的資訊。但就算到了這裡，我們大概還能再往前推一步，例如我們到底為什麼要想弄清楚這裡改變了什麼？</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=728s" target="_blank" rel="noopener noreferrer">12:08</a> 我們真正想做的，是想開一場會議，針對我們的業務方向做出有意義的決策，決定把資金和資源分配到哪裡？我保證這是最後一層，接著我就停下來。但我們可以繼續推下去。我們可以思考，我們一開始到底為什麼要做季度業務檢討？往往目的就是把資金、資源和人力分配到問題和機會上，好讓業務最終能賺更多錢，對吧？這往往就是核心所在。而且我想到了這個階段，如果你擁有前沿 AI 模型，你甚至可以說這就是我們的目標。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=763s" target="_blank" rel="noopener noreferrer">12:43</a> 我們的目標就是找出問題和機會，並把東西重新調動一下。只要有足夠的資料，模型往往好到足以建構出替代方法，通常遠比人類做簡報、盯著 PowerPoint 裡的數字、有點像在上面費力琢磨要好得多。通常有更好的方法來做到這點。這大概就是高度的概念，你去思考自己為什麼要做正在做的事？而且在很多情況下，單純做以前做過的工作，只是用 AI 將其自動化，並不是真正獲得槓桿效益的最佳途徑。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=794s" target="_blank" rel="noopener noreferrer">13:14</a> 這大致上就是這裡的核心論點。我想跟大家聊聊我是如何學到這一點的。我們打造的第一批 Claude 版本，我顯然希望讓它們維持不當機，對吧？大家使用的應用程式，我希望能確保它們在你們手上不會當機。去年年初的運作方式是，我會收到當機報告，我會收到應用程式當機時的資訊，然後我把這些全部收集起來丟給 Claude，說，嘿，幫我修復這個當機問題。到了某個時刻我突然意識到，如果我直接告訴 Claude「讓應用程式維持不當機」，效果會好得多。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=826s" target="_blank" rel="noopener noreferrer">13:46</a> 我再也不想看這些當機報告了。你就直接去幫我把這件事搞定。重點在於，這不只是改改提示詞而已。這其實是非常艱難的工作。這是非常艱難的工作，因為為了讓 Claude 做到這一點，我必須思考 Claude 需要什麼才能把這件事做得非常好？像是如果我是那個模型，我會需要什麼？我會需要一台電腦、需要能存取每一份當機報告、需要能在 Windows、macOS 和 Linux 上執行東西的能力，對吧？那通常是雲端系統無法存取的東西。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=860s" target="_blank" rel="noopener noreferrer">14:20</a> 但我的工作重心，從一份接一份餵給模型當機報告，轉變為賦予模型在這裡能真正發揮效能的所有能力，去為那個終極目標服務，而不是處理一個接一個的任務。我想這正是我若要投入時間與人才時越來越傾向投入的方向：賦予模型存取權限，好讓它能著手處理成果，而非個別任務。這裡顯然有所限制，對吧？像是許多企業最終的存在目的都是為了賺錢，而如果你只是告訴 Claude 去賺錢，目前還不太行得通。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=892s" target="_blank" rel="noopener noreferrer">14:52</a> 我試過，但模型每個月、每年都在這方面不斷進步，取決於你交給模型的問題與任務處於怎樣的高度，我建議你試著往上走一小步，看看會發生什麼。許多人經常會驚訝於成果比他們原本也許預期的還要好得多。這就是這裡的整體概念。</p>
+<h2 id="sec-6">章節 6：深度：用頂尖專家的工具（15:16）</h2>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=916s" target="_blank" rel="noopener noreferrer">15:16</a> 第二點是深度。有時候你並不想考慮目標背後的目標。你的確就是有一項任務，只想讓它執行得極其出色。而在 Claude 的情境下，要把任務執行得極其出色，其實就是給它工具、流程 和該領域最頂尖的人會用的資料，然後產出連最頂尖的人都能從中學到東西的結果。順便一提，這裡有個常見的陷阱，我不知道過去有多少人這樣做過，就是你對模型說「你是一位優秀的資料科學家」。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=948s" target="_blank" rel="noopener noreferrer">15:48</a> 對吧？關於這點的資料好壞參半。這充其量只是對你無害，但在很多情況下其實反而讓模型表現更差。一位優秀的資料科學家——就我們所能判斷，大多數前沿模型其實會想：「懂了，我是優秀的資料科學家，同時也是個相當糟糕的工程師」。你在各個領域都會得到更差的輸出。所以我其實強烈建議大家別這麼做，因為否則模型就只是在進行某種奇怪的角色扮演，本質上只是在為你扮演一位資料科學家。你真正想要的，是你從專家級資料科學家那裡會獲得的輸出與工作品質。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=983s" target="_blank" rel="noopener noreferrer">16:23</a> 所以我們要來稍微談談該怎麼做到這一點，因為我有 5 種不同的技巧。你不要叫模型聽起來像個專家。那其實幫不了你什麼。你要做的是強迫模型堅持使用該領域頂尖人士所用的工具與流程。我剛才提到了資料科學家。那真正的意思是，如果你正在分析新創公司的資料之類，你大概會希望 Claude 不只是聽起來像個資料科學家，而是去為你的使用資料、你的使用者真正建立統計模型，試著找出能被妥善建模的使用者行為模式，對吧？</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1019s" target="_blank" rel="noopener noreferrer">16:59</a> 而且是使用真正的工具。這真的非常實用。真的非常強大。你能從中獲得非常好的結果。最棒的是，你其實不必知道特定領域的專家都使用些什麼。我自己就不是資料科學家。我不知道。但如果你先向 AI 下提示詞說：「告訴我，如果我是該領域的專家，我會使用哪些工具和方法？」，你就能獲得非常好的結果。「我該如何判斷自己的結果好不好？」只要叫模型把那些列出來，然後基本上對它說：「好，太棒了，這就是你現在要做的。」</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1050s" target="_blank" rel="noopener noreferrer">17:30</a> 「你要使用那些工具，把我給你的任何問題給解決。」這裡的第二個想法是，去挑戰你所知道的事。如果你照著我剛才的建議做，你現在就有了一個能存取公司資料的模型，而且它對目前狀況以及問題發生在何處有相當清楚的掌握。我跟客戶交談時，公司內部往往流傳著一些說法，解釋事情為什麼是現在這個樣子。對現場開發軟體的人來說，我們以客戶流失資料為例，對吧？客戶流失就是客戶在某個時間點離開了你的產品。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1081s" target="_blank" rel="noopener noreferrer">18:01</a> 為什麼？我們內部往往會告訴自己某些故事，來解釋為什麼會這樣。如果你擁有一個達到前沿智慧水準的模型，能夠例如為你的使用者行為建立完整的統計模型，你就能驗證你告訴自己的所有這些內部故事，對吧？像是也許你相信的一個說法是新手引導做得不夠好。你就可以去證明這一點。你可以告訴模型：「我要你來證實我的這些看法。」依我的經驗，在大多數組織和大多數新創公司中，很快地，你原本以為屬實的某些事情，其實並不屬實，也無法證明，這本身就是有意思的資訊。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1116s" target="_blank" rel="noopener noreferrer">18:36</a> 第三點是，如果你都已經在驗證事情了，不妨順便發掘新知識。這算是我剛才提到的 Pavel 的例子：「這是我們所有的資料，這是我們已知的 50 顆行星，你能再找到另一顆行星嗎？」同樣地，只要給 AI 大量資料和你在意的特定目標，它相當擅長比你可能以為的更早就辨識出事情。接著是不合理的目標。這是我的最愛之一。不合理的目標非常管用，因為這對人類也同樣有效。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1147s" target="_blank" rel="noopener noreferrer">19:07</a> 多年來一直都行之有效。它的概念是，假設你有一個網站目前載入需要 10 秒，你需要讓它在 5 秒內載入。直接告訴模型讓它在 100 毫秒內載入，看看會發生什麼事。這總是能產生極其有趣的結果，我懇請大家這樣做。就隨便挑一個你實際擁有的目標，把它設得超級不合理，然後看看會發生什麼。這對現有最佳模型尤其有效，因為它們的方法會是最具創意、最有趣的，但這能讓你走得非常遠。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1181s" target="_blank" rel="noopener noreferrer">19:41</a> 接著我也懇請大家使用外部裁判。我的意思是，如果說目前模型有一件事不太擅長，那就是在同一個 session 內評判自己。我剛才給了你們一堆可以做的事情的點子。許多這類事情都依賴模型有辦法證明自己是否朝正確的方向前進。盡可能多使用外部裁判。拿我那個網頁載入的例子來說，「網頁要 10 秒才載入」這個例子相當好辦。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1211s" target="_blank" rel="noopener noreferrer">20:11</a> 模型自己就能找出衡量它的方法。在其他情境下可能稍微困難一點，但無論哪種情況，都請把這件事納入你的工作流程：先建立像這樣的外部機制，能夠衡量模型是否正朝著正確的方向前進。這在各種情境下都會帶來極大的幫助。</p>
+<h2 id="sec-7">章節 7：廣度：一次引進所有領域（20:30）</h2>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1230s" target="_blank" rel="noopener noreferrer">20:30</a> 最後，這份清單上的第四項是廣度。說到廣度，我真正的意思是你想引進盡可能多的領域，來解決擺在眼前的問題。你可以算是把這想成經典的劫盜片，對吧？像《瞞天過海》之類的。前 30 分鐘總是在花時間召集成員。我們得找來非常厲害的騙子和開保險箱的人。那些電影通常不會演成「好，我們只需要 5 個很會開保險箱的人」。有了 AI，你便擁有這樣一個非常有趣的情境：你能為特定問題引進遠多於公司目前擁有的領域專業知識。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1264s" target="_blank" rel="noopener noreferrer">21:04</a> 這真的非常、非常強大。而且我想大家往往受限於只會用眼前現有的個別角色來思考，對吧？像是新創公司往往只會想著「我們有一位資料科學家、一位產品經理、一位工程師」。還有「我的 agent 以資料科學家、產品經理和工程師的身分在跑」。它應該要扮演動態設計師、合成師、說故事的人，以及所有這些其他你公司裡大概沒有的角色與領域。那正是你能從模型獲得大量價值的地方。要在你的提示詞中讓這點發揮極大效果，這裡有個小訣竅。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1298s" target="_blank" rel="noopener noreferrer">21:38</a> 那就是把名詞換成動詞。這非常、非常強大。舉例來說，想想你的簡報，對吧？像我們剛才拿 PowerPoint 簡報當例子。你製作這份簡報時，通常是要讓時間有限、非常忙碌的人，相信某些問題和解決方案。如果你想通了如何把名詞換成動詞，模型將會有效得多，因為它會為你考慮更廣泛的資訊。例如大家會注意到這場簡報有很多精美的動畫。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1332s" target="_blank" rel="noopener noreferrer">22:12</a> 我大概不一定會想到要為了精美動畫耗費大量的 token，但只要多談一點，說要在這裡設計一套非常有說服力、容易跟上 而且有一點趣味的簡報，就會讓 Claude 進入一種模式，開始把更有趣的領域專業知識帶進問題空間。那麼，實際上到底要怎麼做？你到底要如何一次引進整個領域？這需要一點人類的創造力去思考。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1363s" target="_blank" rel="noopener noreferrer">22:43</a> 但你真正想要的是召集一支非常出色的團隊。你想弄清楚有哪些事物是你們公司所欠缺的，並真正倚賴它。作為一個概念，這非常強大。</p>
+<h2 id="sec-8">章節 8：為將來的模型而做（22:57）</h2>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1377s" target="_blank" rel="noopener noreferrer">22:57</a> 我為什麼要告訴你們這一切？無論是在你的公司內部，還是你在個別的提示詞撰寫上，更有野心究竟有什麼好處？我想跟大家講個小故事，聊聊我們實際上是如何打造出 Claude Code 的。我的同事 Boris 最初在 2024 年底著手開發 Claude Code。當時我們有一個名為 Sonnet 3.5 的模型，可以說寫程式很糟。它在名為 SWE-bench 的基準測試中拿到大約 30%。結果當時的產品版圖大多聚焦在小型的自動補全工具上，對吧？像是你仍然被困在 IDE 裡，用的是稍微好一點的 tab 自動補全。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1414s" target="_blank" rel="noopener noreferrer">23:34</a> 光是要有個 Claude Code 來幫你，這個想法本身就有點荒謬。當 Boris 第一次把 Claude Code 發在我們內部的 Slack 時，大概得到 2 個表情符號回應。它並沒有立刻大受歡迎。接下來的 1 月，也就是幾個月後，我們首次將它公開發布。大約在同一時間，你們也有了 Sonnet 3.7，它已經讓我們的 SWE-bench 分數翻倍。對吧？分數從大約 30% 提升到，我想是 67%。這對很多人來說真的非常非常令人意外。那是一個「喔，模型現在會寫程式了」的時刻。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1446s" target="_blank" rel="noopener noreferrer">24:06</a> 我們原本覺得那是不可能的。但我想，對 Boris 來說，這正是時候。他覺得：「當然，模型現在會寫程式了。」「我對步調會往哪裡走很有感覺。」我想，這可以在很多其他領域重現。而且，打造產品時，依據模型未來終將具備的能力來規劃，這個想法本身依然非常有力量。這背後也有一點我自己的產品打造理念。我一直試著在 Anthropic 的團隊和自己打造的產品中實踐這個想法。這裡的做法有些不同。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1479s" target="_blank" rel="noopener noreferrer">24:39</a> 很多人會看現在 AI 的能力，也就是今天公開模型展現出的能力，甚至可能找到某個很有價值的能力缺口，對吧？你可能會發現 Claude 做不到某件事。你可能會想，好，太好了。我要圍繞填補這個缺口來打造整間新創公司。我要填補這個缺口。我要打造一家很棒的、專做（某某領域）的 AI 公司，來填補這個特定缺口。我不覺得這是個好主意。我認為你真正應該做的，是圍繞模型會不斷進步這個想法來打造公司，把重心改放在人這一邊。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1513s" target="_blank" rel="noopener noreferrer">25:13</a> 想想看，如果模型大幅進步，我該如何讓要使用這項工具的人更能發揮所長？我親自參與並推出的第一批工具之一，就是 Cowork。Cowork 遵循非常相似的理念：模型到底有多好，其實沒那麼重要。介面可以維持原樣，對吧？就像你們一開始看到的那些漂亮的 3D 場景。我們推出的 Cowork 第一個版本，還做不到那些事。它缺少底層模型能力。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1545s" target="_blank" rel="noopener noreferrer">25:45</a> 它還不具備對 Blender 實際運作方式的理解。它沒有空間感知能力。當時還沒有多模態能力。有各種原因讓它當時無法運作。但現在你可以相當輕鬆地把這些放進去，而且行得通。但 Cowork 的核心主張是：如果模型能替你工作，一個好的介面該長什麼樣子？我們該如何協助人們與模型一起處理實際工作和任務，而不只是回答問題？在這個宏大的想法裡——你在使用模型和打造產品時，應該更有野心——</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1579s" target="_blank" rel="noopener noreferrer">26:19</a> 我想我要懇請大家在打造產品時，真正把這個想法深植其中：模型會大幅進步。模型很可能會在很短的時間內進步到讓我們所有人都驚訝的程度；請把這點放在你正在打造的 AI 產品核心。</p>
+<h2 id="sec-9">章節 9：收尾：什麼叫不可能（26:34）</h2>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1594s" target="_blank" rel="noopener noreferrer">26:34</a> 最後，我們實際上該怎麼做呢，對吧？我明白這有點棘手，也不容易。有個關於數學家的動人故事，我一直很喜歡。他叫 George Dantzig。有一天，他偶然走進一間教室，看到白板上有兩道題目。他想，嗯，我猜那一定是作業。他把題目抄下來，然後回家。人們真的很難理解什麼是可能、什麼是不可能。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1631s" target="_blank" rel="noopener noreferrer">27:11</a> George 的情況是，他就以為這是作業，覺得自己應該解出這些題目，結果他交作業時，已經解出了兩道此前 100 年來都懸而未決的題目，純粹是因為他心想：喔，這應該做得到，所以就做得到。我自己也跑步，現在這件事讓人相當興奮，因為有很多人正在跑破兩小時馬拉松。而且同樣地，有一種想法是：我們只需要有一個人做到，其他人突然就會想：喔，我猜我們現在也能跑破兩小時了。如果我從 Claude 的角度來想這件事，</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1665s" target="_blank" rel="noopener noreferrer">27:45</a> 我很喜歡使用 Claude、和 Claude 一起工作的其中一點是，人類長久以來一直在學習什麼叫不可能。我們多少都根深蒂固地認為，有些事我們做得到，有些事做不到。Claude 還沒學會什麼是可能、什麼是不可能。Claude 很樂意替你做任何事。而且，這對所有 AI 模型都成立。你不必只把我的建議用在我們的產品上。但我真的要懇請你們，基本上就把這個想法交給 Claude：喔，這裡有兩道看似不可能的題目，就把它們當成作業。</p>
+<p><a href="https://www.youtube.com/watch?v=ig6qrUzLd1c&amp;t=1696s" target="_blank" rel="noopener noreferrer">28:16</a> 請你就去把它們完成。這就是我最後想說的。非常謝謝大家。［掌聲］</p>
+</article></main>
+<footer>
+<p>本頁為非官方翻譯，由 AI 模型翻譯與審查，未經人工逐句校對；英文底稿是 YouTube 機器字幕，經 AI 依音訊校對，不等於人工對照原音。影片版權屬原權利人。另見：<a href="index.html">深度導讀</a>、<a href="player.html">字幕同步播放器</a>。</p>
+</footer>
+</div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="圖片放大檢視"><button type="button" aria-label="關閉放大檢視">關閉（Esc）</button><img src="" alt=""></div>
+<script>
+(function(){
+  var box=document.getElementById('lightbox'), big=box.querySelector('img'), btn=box.querySelector('button'), last=null;
+  function open(img){last=img;big.src=img.currentSrc||img.src;big.alt=img.alt;box.classList.add('is-open');btn.focus();}
+  function close(){box.classList.remove('is-open');big.removeAttribute('src');if(last){last.focus();}}
+  document.querySelectorAll('figure img').forEach(function(img){
+    img.addEventListener('click',function(){open(img);});
+    img.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(img);}});
+  });
+  box.addEventListener('click',function(e){if(e.target===box||e.target===btn){close();}});
+  document.addEventListener('keydown',function(e){
+    if(!box.classList.contains('is-open'))return;
+    if(e.key==='Escape'){close();}
+    if(e.key==='Tab'){e.preventDefault();btn.focus();}
+  });
+})();
+</script>
+</body>
+</html>

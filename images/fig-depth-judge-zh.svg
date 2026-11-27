@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" font-family='"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif'>
+<title>深度的五個做法（示意）</title>
+<desc>本文整理的示意，依講者 16:28–20:25 的說法：四個做法並列，等寬、不分先後：用頂尖專家的工具與流程、挑戰你以為知道的事、順便產生新知識、設不合理的目標。最下方的底座是第五個做法：找外部裁判，標示前面許多做法都靠它。底座外框緩慢明暗；系統設定減少動態時停在靜態畫面。</desc>
+<style>.glow{opacity:.15;animation:glow 8s ease-in-out infinite}@keyframes glow{0%,100%{opacity:.15}50%{opacity:.45}}@media (prefers-reduced-motion: reduce){.glow{animation:none}}</style>
+<rect width="960" height="540" fill="#f9f7f4" data-ignore="1"/>
+<text x="48" y="96" font-size="30" fill="#1f2430" font-weight="700">深度的五個做法</text>
+<rect x="50" y="140" width="200" height="136" rx="14" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="way1" data-eq="ways"/>
+<rect x="74" y="140" width="152" height="5" fill="#2c5a80"/>
+<text x="150.0" y="199.0" font-size="24" fill="#1f2430" text-anchor="middle" data-in="way1"><tspan x="150.0" dy="0">用頂尖專家的</tspan><tspan x="150.0" dy="36.0">工具與流程</tspan></text>
+<rect x="270" y="140" width="200" height="136" rx="14" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="way2" data-eq="ways"/>
+<rect x="294" y="140" width="152" height="5" fill="#2c5a80"/>
+<text x="370.0" y="199.0" font-size="24" fill="#1f2430" text-anchor="middle" data-in="way2"><tspan x="370.0" dy="0">挑戰你以為</tspan><tspan x="370.0" dy="36.0">知道的事</tspan></text>
+<rect x="490" y="140" width="200" height="136" rx="14" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="way3" data-eq="ways"/>
+<rect x="514" y="140" width="152" height="5" fill="#2c5a80"/>
+<text x="590.0" y="217.0" font-size="24" fill="#1f2430" text-anchor="middle" data-in="way3">順便產生新知識</text>
+<rect x="710" y="140" width="200" height="136" rx="14" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="way4" data-eq="ways"/>
+<rect x="734" y="140" width="152" height="5" fill="#2c5a80"/>
+<text x="810.0" y="217.0" font-size="24" fill="#1f2430" text-anchor="middle" data-in="way4">設不合理的目標</text>
+<rect class="glow" x="42" y="308" width="876" height="120" rx="24" fill="none" stroke="#2c5a80" stroke-width="5"/>
+<rect x="50" y="316" width="860" height="104" rx="16" fill="#e8eef4" stroke="#2c5a80" stroke-width="2" data-box="judge"/>
+<text x="480.0" y="362" font-size="30" fill="#2c5a80" font-weight="700" text-anchor="middle" data-in="judge">找外部裁判</text>
+<text x="480.0" y="400" font-size="24" fill="#1f2430" text-anchor="middle" data-in="judge">前面許多做法都靠它</text>
+</svg>

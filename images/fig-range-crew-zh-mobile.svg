@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 960" width="540" height="960" role="img" font-family='"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif'>
+<title>把名詞換成動詞，再引進領域（示意）</title>
+<desc>本文整理的示意，依講者 21:17–21:58 的說法：同一件事用名詞說是簡報；換成動詞，通常是讓忙碌的人相信某些問題和解決方案；從動詞才看得出要引進哪些領域，他舉的例子是動態設計師、影像合成師、說故事的人。三個領域是例子，不是完整名單，沒有先後順序。</desc>
+<rect width="540" height="960" fill="#f9f7f4" data-ignore="1"/>
+<rect x="40" y="40" width="460" height="180" rx="18" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="noun"/>
+<text x="72" y="92" font-size="26" fill="#5a606d" font-weight="700" data-in="noun">名詞</text>
+<text x="72" y="172" font-size="40" fill="#1f2430" font-weight="700" data-in="noun">簡報</text>
+<rect x="324" y="84" width="136" height="84" rx="6" fill="#f9f7f4" stroke="#b3ada3" stroke-width="2.5"/>
+<line x1="338" y1="102" x2="399" y2="102" stroke="#b3ada3" stroke-width="5" stroke-linecap="round"/>
+<line x1="338" y1="122" x2="414" y2="122" stroke="#ddd4c6" stroke-width="4" stroke-linecap="round"/>
+<line x1="338" y1="136" x2="392" y2="136" stroke="#ddd4c6" stroke-width="4" stroke-linecap="round"/>
+<path d="M392 168 V180 M378 180 H406" fill="none" stroke="#b3ada3" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="270.0" y1="230.0" x2="270.0" y2="250.0" stroke="#5a606d" stroke-width="4" stroke-linecap="round"/>
+<path d="M270.0 266.0 L261.0 250.0 L279.0 250.0 Z" fill="#5a606d"/>
+<rect x="40" y="278" width="460" height="220" rx="18" fill="#fffdfa" stroke="#336f4e" stroke-width="2" data-box="verb"/>
+<text x="72" y="330" font-size="26" fill="#336f4e" font-weight="700" data-in="verb">動詞</text>
+<line x1="74" y1="370" x2="74" y2="456" stroke="#336f4e" stroke-width="5" stroke-linecap="round"/>
+<text x="98" y="402" font-size="28" fill="#1f2430" data-in="verb"><tspan x="98" dy="0">通常是讓忙碌的人相信</tspan><tspan x="98" dy="42.0">某些問題和解決方案</tspan></text>
+<line x1="270.0" y1="508.0" x2="270.0" y2="528.0" stroke="#5a606d" stroke-width="4" stroke-linecap="round"/>
+<path d="M270.0 544.0 L261.0 528.0 L279.0 528.0 Z" fill="#5a606d"/>
+<rect x="40" y="556" width="460" height="364" rx="18" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="crew"/>
+<text x="72" y="608" font-size="26" fill="#336f4e" font-weight="700" data-in="crew">引進的領域（例）</text>
+<rect x="72" y="644" width="396" height="68" rx="34" fill="#e6f0ea" stroke="#336f4e" stroke-width="1.5" data-box="crew1"/>
+<text x="270.0" y="688" font-size="26" fill="#336f4e" text-anchor="middle" data-in="crew1">動態設計師</text>
+<rect x="72" y="732" width="396" height="68" rx="34" fill="#e6f0ea" stroke="#336f4e" stroke-width="1.5" data-box="crew2"/>
+<text x="270.0" y="776" font-size="26" fill="#336f4e" text-anchor="middle" data-in="crew2">影像合成師</text>
+<rect x="72" y="820" width="396" height="68" rx="34" fill="#e6f0ea" stroke="#336f4e" stroke-width="1.5" data-box="crew3"/>
+<text x="270.0" y="864" font-size="26" fill="#336f4e" text-anchor="middle" data-in="crew3">說故事的人</text>
+</svg>

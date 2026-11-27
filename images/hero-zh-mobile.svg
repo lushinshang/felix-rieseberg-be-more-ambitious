@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="720" height="720" role="img" font-family='"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif'>
+<title>封面示意：越來越陡的曲線與四個方向</title>
+<desc>本文製作的抽象封面示意，不是影片畫面。一條由左下往右上、越往右越陡的曲線，代表步調加快；曲線下方有一組從同一點出發、指向四個方向的箭頭：往上、往下、往左右兩側，以及斜向前方的一支淡灰虛線，暗示野心的四個面向。圖內沒有文字。曲線上有一小段亮色沿線緩慢移動、箭頭輕微明暗變化；系統設定減少動態時停在靜態畫面。</desc>
+<style>.run{animation:run 10s linear infinite}@keyframes run{0%{stroke-dashoffset:70;opacity:0}6%{opacity:1}88%{opacity:1}100%{stroke-dashoffset:-1000;opacity:0}}.tip{transform-box:fill-box;transform-origin:center;animation:tip 10s ease-in-out infinite}@keyframes tip{0%,80%,100%{transform:scale(1)}90%{transform:scale(1.35)}}.a-up{animation:fade 8s ease-in-out infinite}.a-down{animation:fade 8s ease-in-out 2s infinite}.a-range{animation:fade 8s ease-in-out 4s infinite}.a-speed{animation:fade 8s ease-in-out 6s infinite}@keyframes fade{0%,40%,100%{opacity:1}20%{opacity:.5}}@media (prefers-reduced-motion: reduce){.mv{animation:none !important}.run{opacity:0}}</style>
+<defs><linearGradient id="area" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#a84d24" stop-opacity=".02"/><stop offset="1" stop-color="#a84d24" stop-opacity=".12"/></linearGradient></defs>
+<rect width="720" height="720" fill="#f9f7f4" data-ignore="1"/>
+<line x1="48" y1="0" x2="48" y2="720" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="96" y1="0" x2="96" y2="720" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="144" y1="0" x2="144" y2="720" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="192" y1="0" x2="192" y2="720" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="240" y1="0" x2="240" y2="720" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="288" y1="0" x2="288" y2="720" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="336" y1="0" x2="336" y2="720" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="384" y1="0" x2="384" y2="720" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="432" y1="0" x2="432" y2="720" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="480" y1="0" x2="480" y2="720" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="528" y1="0" x2="528" y2="720" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="576" y1="0" x2="576" y2="720" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="624" y1="0" x2="624" y2="720" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="672" y1="0" x2="672" y2="720" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="0" y1="48" x2="720" y2="48" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="0" y1="96" x2="720" y2="96" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="0" y1="144" x2="720" y2="144" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="0" y1="192" x2="720" y2="192" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="0" y1="240" x2="720" y2="240" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="0" y1="288" x2="720" y2="288" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="0" y1="336" x2="720" y2="336" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="0" y1="384" x2="720" y2="384" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="0" y1="432" x2="720" y2="432" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="0" y1="480" x2="720" y2="480" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="0" y1="528" x2="720" y2="528" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="0" y1="576" x2="720" y2="576" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="0" y1="624" x2="720" y2="624" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<line x1="0" y1="672" x2="720" y2="672" stroke="#ece7df" stroke-width="1" data-ignore="1"/>
+<path d="M72.0 600.0 L81.1 599.0 L90.1 598.0 L99.2 596.9 L108.2 595.8 L117.3 594.5 L126.4 593.3 L135.4 591.9 L144.5 590.5 L153.6 589.1 L162.6 587.5 L171.7 585.9 L180.8 584.1 L189.8 582.3 L198.9 580.4 L207.9 578.4 L217.0 576.2 L226.1 574.0 L235.1 571.6 L244.2 569.2 L253.2 566.6 L262.3 563.8 L271.4 560.9 L280.4 557.9 L289.5 554.6 L298.6 551.3 L307.6 547.7 L316.7 544.0 L325.8 540.0 L334.8 535.9 L343.9 531.5 L352.9 526.9 L362.0 522.0 L371.1 516.9 L380.1 511.5 L389.2 505.9 L398.2 499.9 L407.3 493.6 L416.4 487.0 L425.4 480.1 L434.5 472.7 L443.6 465.0 L452.6 456.9 L461.7 448.4 L470.8 439.4 L479.8 429.9 L488.9 419.9 L497.9 409.4 L507.0 398.3 L516.1 386.7 L525.1 374.4 L534.2 361.5 L543.2 347.9 L552.3 333.5 L561.4 318.5 L570.4 302.6 L579.5 285.9 L588.6 268.3 L597.6 249.7 L606.7 230.2 L615.8 209.7 L624.8 188.0 L633.9 165.2 L642.9 141.3 L652.0 116.0 L652.0 720 L72.0 720 Z" fill="url(#area)" data-ignore="1"/>
+<path d="M72.0 600.0 L81.1 599.0 L90.1 598.0 L99.2 596.9 L108.2 595.8 L117.3 594.5 L126.4 593.3 L135.4 591.9 L144.5 590.5 L153.6 589.1 L162.6 587.5 L171.7 585.9 L180.8 584.1 L189.8 582.3 L198.9 580.4 L207.9 578.4 L217.0 576.2 L226.1 574.0 L235.1 571.6 L244.2 569.2 L253.2 566.6 L262.3 563.8 L271.4 560.9 L280.4 557.9 L289.5 554.6 L298.6 551.3 L307.6 547.7 L316.7 544.0 L325.8 540.0 L334.8 535.9 L343.9 531.5 L352.9 526.9 L362.0 522.0 L371.1 516.9 L380.1 511.5 L389.2 505.9 L398.2 499.9 L407.3 493.6 L416.4 487.0 L425.4 480.1 L434.5 472.7 L443.6 465.0 L452.6 456.9 L461.7 448.4 L470.8 439.4 L479.8 429.9 L488.9 419.9 L497.9 409.4 L507.0 398.3 L516.1 386.7 L525.1 374.4 L534.2 361.5 L543.2 347.9 L552.3 333.5 L561.4 318.5 L570.4 302.6 L579.5 285.9 L588.6 268.3 L597.6 249.7 L606.7 230.2 L615.8 209.7 L624.8 188.0 L633.9 165.2 L642.9 141.3 L652.0 116.0" fill="none" stroke="#a84d24" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="mv run" d="M72.0 600.0 L81.1 599.0 L90.1 598.0 L99.2 596.9 L108.2 595.8 L117.3 594.5 L126.4 593.3 L135.4 591.9 L144.5 590.5 L153.6 589.1 L162.6 587.5 L171.7 585.9 L180.8 584.1 L189.8 582.3 L198.9 580.4 L207.9 578.4 L217.0 576.2 L226.1 574.0 L235.1 571.6 L244.2 569.2 L253.2 566.6 L262.3 563.8 L271.4 560.9 L280.4 557.9 L289.5 554.6 L298.6 551.3 L307.6 547.7 L316.7 544.0 L325.8 540.0 L334.8 535.9 L343.9 531.5 L352.9 526.9 L362.0 522.0 L371.1 516.9 L380.1 511.5 L389.2 505.9 L398.2 499.9 L407.3 493.6 L416.4 487.0 L425.4 480.1 L434.5 472.7 L443.6 465.0 L452.6 456.9 L461.7 448.4 L470.8 439.4 L479.8 429.9 L488.9 419.9 L497.9 409.4 L507.0 398.3 L516.1 386.7 L525.1 374.4 L534.2 361.5 L543.2 347.9 L552.3 333.5 L561.4 318.5 L570.4 302.6 L579.5 285.9 L588.6 268.3 L597.6 249.7 L606.7 230.2 L615.8 209.7 L624.8 188.0 L633.9 165.2 L642.9 141.3 L652.0 116.0" pathLength="1000" fill="none" stroke="#f4c9a6" stroke-width="4.4" stroke-linecap="round" stroke-dasharray="70 1100" stroke-dashoffset="70"/>
+<circle class="mv tip" cx="652.0" cy="116.0" r="12.8" fill="#a84d24"/>
+<circle cx="144.5" cy="590.5" r="7.2" fill="#f9f7f4" stroke="#a84d24" stroke-width="4.0"/>
+<circle cx="253.2" cy="566.6" r="7.2" fill="#f9f7f4" stroke="#a84d24" stroke-width="4.0"/>
+<circle cx="362.0" cy="522.0" r="7.2" fill="#f9f7f4" stroke="#a84d24" stroke-width="4.0"/>
+<circle cx="452.6" cy="456.9" r="7.2" fill="#f9f7f4" stroke="#a84d24" stroke-width="4.0"/>
+<circle cx="525.1" cy="374.4" r="7.2" fill="#f9f7f4" stroke="#a84d24" stroke-width="4.0"/>
+<circle cx="579.5" cy="285.9" r="7.2" fill="#f9f7f4" stroke="#a84d24" stroke-width="4.0"/>
+<circle cx="540" cy="580" r="86" fill="#fffdfa" fill-opacity=".85" stroke="#ddd4c6" stroke-width="1.5" data-ignore="1"/>
+<g class="mv a-speed">
+<line x1="530.1" y1="589.9" x2="499.0" y2="621.0" stroke="#b3ada3" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 9"/>
+<path d="M486.3 633.7 L491.9 613.9 L506.1 628.1 Z" fill="#b3ada3"/>
+</g>
+<g class="mv a-up">
+<line x1="540.0" y1="566.0" x2="540.0" y2="522.0" stroke="#a84d24" stroke-width="5" stroke-linecap="round"/>
+<path d="M540.0 504.0 L550.0 522.0 L530.0 522.0 Z" fill="#a84d24"/>
+</g>
+<g class="mv a-down">
+<line x1="540.0" y1="594.0" x2="540.0" y2="638.0" stroke="#2c5a80" stroke-width="5" stroke-linecap="round"/>
+<path d="M540.0 656.0 L530.0 638.0 L550.0 638.0 Z" fill="#2c5a80"/>
+</g>
+<g class="mv a-range">
+<line x1="554.0" y1="580.0" x2="598.0" y2="580.0" stroke="#336f4e" stroke-width="5" stroke-linecap="round"/>
+<path d="M616.0 580.0 L598.0 590.0 L598.0 570.0 Z" fill="#336f4e"/>
+<line x1="526.0" y1="580.0" x2="482.0" y2="580.0" stroke="#336f4e" stroke-width="5" stroke-linecap="round"/>
+<path d="M464.0 580.0 L482.0 570.0 L482.0 590.0 Z" fill="#336f4e"/>
+</g>
+<circle cx="540" cy="580" r="9" fill="#1f2430"/>
+</svg>

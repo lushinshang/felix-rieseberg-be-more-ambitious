@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 960" width="540" height="960" role="img" font-family='"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif'>
+<title>深度的五個做法（示意）</title>
+<desc>本文整理的示意，依講者 16:28–20:25 的說法：四個做法並列，等寬、不分先後：用頂尖專家的工具與流程、挑戰你以為知道的事、順便產生新知識、設不合理的目標。最下方的底座是第五個做法：找外部裁判，標示前面許多做法都靠它。底座外框緩慢明暗；系統設定減少動態時停在靜態畫面。</desc>
+<style>.glow{opacity:.15;animation:glow 8s ease-in-out infinite}@keyframes glow{0%,100%{opacity:.15}50%{opacity:.45}}@media (prefers-reduced-motion: reduce){.glow{animation:none}}</style>
+<rect width="540" height="960" fill="#f9f7f4" data-ignore="1"/>
+<text x="40" y="100" font-size="32" fill="#1f2430" font-weight="700">深度的五個做法</text>
+<rect x="40" y="148" width="460" height="108" rx="14" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="way1" data-eq="ways"/>
+<rect x="40" y="170" width="5" height="64" fill="#2c5a80"/>
+<text x="68" y="211.0" font-size="26" fill="#1f2430" data-in="way1">用頂尖專家的工具與流程</text>
+<rect x="40" y="280" width="460" height="108" rx="14" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="way2" data-eq="ways"/>
+<rect x="40" y="302" width="5" height="64" fill="#2c5a80"/>
+<text x="68" y="343.0" font-size="26" fill="#1f2430" data-in="way2">挑戰你以為知道的事</text>
+<rect x="40" y="412" width="460" height="108" rx="14" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="way3" data-eq="ways"/>
+<rect x="40" y="434" width="5" height="64" fill="#2c5a80"/>
+<text x="68" y="475.0" font-size="26" fill="#1f2430" data-in="way3">順便產生新知識</text>
+<rect x="40" y="544" width="460" height="108" rx="14" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="way4" data-eq="ways"/>
+<rect x="40" y="566" width="5" height="64" fill="#2c5a80"/>
+<text x="68" y="607.0" font-size="26" fill="#1f2430" data-in="way4">設不合理的目標</text>
+<rect class="glow" x="32" y="684" width="476" height="172" rx="24" fill="none" stroke="#2c5a80" stroke-width="5"/>
+<rect x="40" y="692" width="460" height="156" rx="16" fill="#e8eef4" stroke="#2c5a80" stroke-width="2" data-box="judge"/>
+<text x="270.0" y="758" font-size="34" fill="#2c5a80" font-weight="700" text-anchor="middle" data-in="judge">找外部裁判</text>
+<text x="270.0" y="806" font-size="26" fill="#1f2430" text-anchor="middle" data-in="judge">前面許多做法都靠它</text>
+</svg>

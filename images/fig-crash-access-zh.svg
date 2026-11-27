@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" font-family='"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif'>
+<title>從修一個當機到維持不當機（示意）</title>
+<desc>本文整理的示意，依講者 13:28–14:43 的自述：先是以前，一份一份交當機報告，每次說幫我修這個當機；再來是後來，只交一個目標：讓應用程式維持不當機，底下列出要先備齊的三項：一台電腦、每一份當機報告的存取權、能在 Windows、macOS、Linux 上執行。</desc>
+<rect width="960" height="540" fill="#f9f7f4" data-ignore="1"/>
+<rect x="40" y="48" width="288" height="444" rx="18" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="before"/>
+<text x="68" y="100" font-size="28" fill="#5a606d" font-weight="700" data-in="before">以前</text>
+<rect x="68" y="124" width="232" height="64" rx="32" fill="#efece7" stroke="#b3ada3" stroke-width="1.5" data-box="ask"/>
+<text x="184.0" y="165" font-size="24" fill="#1f2430" text-anchor="middle" data-in="ask">幫我修這個當機</text>
+<line x1="100" y1="242" x2="144" y2="198" stroke="#b3ada3" stroke-width="2" stroke-dasharray="3 6" stroke-linecap="round"/>
+<path d="M64 252 H122 L136 266 V356 H64 Z" fill="#fffdfa" stroke="#d9b89c" stroke-width="2" stroke-linejoin="round"/>
+<path d="M122 252 V266 H136" fill="none" stroke="#d9b89c" stroke-width="2" stroke-linejoin="round"/>
+<line x1="76" y1="274" x2="106" y2="274" stroke="#ddd4c6" stroke-width="4" stroke-linecap="round"/>
+<line x1="76" y1="288" x2="98" y2="288" stroke="#ddd4c6" stroke-width="4" stroke-linecap="round"/>
+<path d="M76.0 320.6 L87.0 320.6 L94.2 306.6 L102.9 332.6 L110.1 314.6 L115.8 320.6 L124.0 320.6" fill="none" stroke="#a84d24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="184" y1="242" x2="184" y2="198" stroke="#b3ada3" stroke-width="2" stroke-dasharray="3 6" stroke-linecap="round"/>
+<path d="M148 252 H206 L220 266 V356 H148 Z" fill="#fffdfa" stroke="#d9b89c" stroke-width="2" stroke-linejoin="round"/>
+<path d="M206 252 V266 H220" fill="none" stroke="#d9b89c" stroke-width="2" stroke-linejoin="round"/>
+<line x1="160" y1="274" x2="190" y2="274" stroke="#ddd4c6" stroke-width="4" stroke-linecap="round"/>
+<line x1="160" y1="288" x2="182" y2="288" stroke="#ddd4c6" stroke-width="4" stroke-linecap="round"/>
+<path d="M160.0 320.6 L171.0 320.6 L178.2 306.6 L186.9 332.6 L194.1 314.6 L199.8 320.6 L208.0 320.6" fill="none" stroke="#a84d24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="268" y1="242" x2="224" y2="198" stroke="#b3ada3" stroke-width="2" stroke-dasharray="3 6" stroke-linecap="round"/>
+<path d="M232 252 H290 L304 266 V356 H232 Z" fill="#fffdfa" stroke="#d9b89c" stroke-width="2" stroke-linejoin="round"/>
+<path d="M290 252 V266 H304" fill="none" stroke="#d9b89c" stroke-width="2" stroke-linejoin="round"/>
+<line x1="244" y1="274" x2="274" y2="274" stroke="#ddd4c6" stroke-width="4" stroke-linecap="round"/>
+<line x1="244" y1="288" x2="266" y2="288" stroke="#ddd4c6" stroke-width="4" stroke-linecap="round"/>
+<path d="M244.0 320.6 L255.0 320.6 L262.2 306.6 L270.9 332.6 L278.1 314.6 L283.8 320.6 L292.0 320.6" fill="none" stroke="#a84d24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="184.0" y="420" font-size="22" fill="#5a606d" text-anchor="middle" data-in="before">一份一份交當機報告</text>
+<line x1="342.0" y1="270.0" x2="364.0" y2="270.0" stroke="#5a606d" stroke-width="4" stroke-linecap="round"/>
+<path d="M380.0 270.0 L364.0 279.0 L364.0 261.0 Z" fill="#5a606d"/>
+<rect x="392" y="48" width="528" height="444" rx="18" fill="#fffdfa" stroke="#ddd4c6" stroke-width="1.5" data-box="after"/>
+<text x="420" y="100" font-size="28" fill="#a84d24" font-weight="700" data-in="after">後來</text>
+<rect x="420" y="124" width="476" height="64" rx="32" fill="#f2e3d6" stroke="#a84d24" stroke-width="2" data-box="goal"/>
+<text x="658.0" y="166" font-size="26" fill="#1f2430" font-weight="700" text-anchor="middle" data-in="goal">讓應用程式維持不當機</text>
+<path d="M418 188 V428" fill="none" stroke="#d9b89c" stroke-width="3"/>
+<line x1="418" y1="252" x2="436" y2="252" stroke="#d9b89c" stroke-width="3"/>
+<rect x="436" y="216" width="460" height="72" rx="12" fill="#f9f7f4" stroke="#ddd4c6" stroke-width="1.5" data-box="pre1"/>
+<rect x="449" y="239.0" width="30" height="20" rx="3" fill="none" stroke="#2c5a80" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M464 259.0 V265.0 M456 265.0 H472" fill="none" stroke="#2c5a80" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="492" y="260.0" font-size="22" fill="#1f2430" data-in="pre1">一台電腦</text>
+<line x1="418" y1="340" x2="436" y2="340" stroke="#d9b89c" stroke-width="3"/>
+<rect x="436" y="304" width="460" height="72" rx="12" fill="#f9f7f4" stroke="#ddd4c6" stroke-width="1.5" data-box="pre2"/>
+<circle cx="456" cy="340.0" r="7" fill="none" stroke="#2c5a80" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M463 340.0 H479 M473 340.0 V346.0 M478 340.0 V345.0" fill="none" stroke="#2c5a80" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="492" y="348.0" font-size="22" fill="#1f2430" data-in="pre2">每一份當機報告的存取權</text>
+<line x1="418" y1="428" x2="436" y2="428" stroke="#d9b89c" stroke-width="3"/>
+<rect x="436" y="392" width="460" height="72" rx="12" fill="#f9f7f4" stroke="#ddd4c6" stroke-width="1.5" data-box="pre3"/>
+<rect x="448.5" y="419.0" width="9" height="18" rx="2" fill="none" stroke="#2c5a80" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="459.5" y="419.0" width="9" height="18" rx="2" fill="none" stroke="#2c5a80" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="470.5" y="419.0" width="9" height="18" rx="2" fill="none" stroke="#2c5a80" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="492" y="436.0" font-size="22" fill="#1f2430" data-in="pre3">能在 Windows、macOS、Linux 上執行</text>
+</svg>
