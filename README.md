@@ -16,6 +16,7 @@ Anthropic 工程主管 Felix Rieseberg 在 Slush 2026 的演講〈Be More Ambiti
 - 查證：Claude Sonnet 5.5、codex 的 gpt-5.6-sol、agy 的 Gemini 3.8 Flash 各自獨立查證，Claude Opus 5.5 彙整，主控親自開啟一手頁面核對。
 - 分析透鏡（`ai-mentor-agents`，只借分析框架）與撰稿：Claude Opus 5.5。
 - 審稿：Claude Sonnet 5.5 核事實、Claude Opus 5.5 審編輯；Claude Opus 5.5 修稿、終審與潤稿。
+- 版面審查：agy 的 Gemini 4 Neon 以 Awwwards、Webby 的評審面向審查導讀主頁的版面與互動，主控逐條核對後改了一輪樣式與互動（2026-11-28），文章內容沒有改動。
 - 圖：七張示意圖由 Claude Opus 5.5 以 SVG 繪製（封面、數學時間軸、深度五個做法三張帶動態效果），都是本文對講者說法的整理，不是影片畫面；另有一張教室插畫由 codex CLI 的生圖功能產生，是氣氛示意，圖內沒有文字。
 
 英文字幕是 YouTube 機器字幕，經 AI 依音訊校對，未經人工逐句校對，仍可能有誤；AI 聽音不等於人工對照原音。引言的中文是 AI 翻譯，不是講者原話。
@@ -52,7 +53,7 @@ Anthropic 工程主管 Felix Rieseberg 在 Slush 2026 的演講〈Be More Ambiti
 
 ## 狀態
 
-已發布（2026-11-28）。
+已發布（2026-11-28）；同日更新導讀主頁的版面與互動。
 
 - 導讀：https://lushinshang.github.io/felix-rieseberg-be-more-ambitious/
 - 播放器：https://lushinshang.github.io/felix-rieseberg-be-more-ambitious/player.html

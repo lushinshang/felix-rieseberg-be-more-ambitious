@@ -125,9 +125,139 @@ footer{max-width:720px;margin:64px auto 0;padding-top:16px;border-top:1px solid 
   section.summary-card{padding:4px 16px 8px}
 }
 </style>
+<style data-theme>
+/* theme: custom */
+:root{--bg:#f9f7f4;--surface:#fffdf9;--ink:#1a1a1a;--muted:#5f5b54;--line:#e4dfd6;--accent:#a84d24;--accent-ink:#8a3b18;--note:#f0ebe1;--code:#ece6d8;--link:#1f5f99;--card:#fff6e8;--card-line:#e8c99a;--shadow:0 6px 24px rgba(40,30,10,.08);--th-signal:var(--accent);--th-on-accent:#ffffff;--th-h1-size:clamp(1.8rem,1.15rem + 2.6vw,3rem);--th-h1-weight:800;--th-h1-spacing:-0.01em;--th-h1-line:1.25;}
+@media (prefers-color-scheme: dark){:root{--bg:#1b1a18;--surface:#26241f;--ink:#ece8de;--muted:#aaa497;--line:#3a3730;--accent:#e08a62;--accent-ink:#f0a685;--note:#2f2c25;--code:#33302a;--link:#8fbde8;--card:#2d2820;--card-line:#5b4a30;--shadow:0 6px 24px rgba(0,0,0,.35);--th-signal:var(--accent);--th-on-accent:#111111;}}
+.skip{color:var(--th-on-accent)}
+h1{word-break:keep-all;overflow-wrap:anywhere;font-size:var(--th-h1-size);font-weight:var(--th-h1-weight);letter-spacing:var(--th-h1-spacing);line-height:var(--th-h1-line);}
+</style>
 <style data-polish>
 /* 摘要卡片內的圖不要超出卡片（預設 section-figure 會放寬到 860px 並以 transform 置中） */
 .summary-card figure.section-figure{margin:18px 0 6px;transform:none;width:100%}
+
+/* ===== 2026-11-28 依 agy Gemini 4 Neon 審查改一輪（只改外觀與互動，不改內容） ===== */
+
+/* 色彩：強調色改取自封面曲線的赭紅（theme tokens），三個面向沿用示意圖的三色 */
+:root{color-scheme:light dark;--dim-alt:#a84d24;--dim-depth:#2c5a80;--dim-range:#336f4e;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media (prefers-color-scheme: dark){:root{--dim-alt:#e08a62;--dim-depth:#7fb0dc;--dim-range:#74bd95}}
+#sec-3{border-color:var(--dim-alt)}
+#sec-4{border-color:var(--dim-depth)}
+#sec-5{border-color:var(--dim-range)}
+nav.toc a[href="#sec-3"]::before,nav.toc a[href="#sec-4"]::before,nav.toc a[href="#sec-5"]::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;vertical-align:.08em}
+nav.toc a[href="#sec-3"]::before{background:var(--dim-alt)}
+nav.toc a[href="#sec-4"]::before{background:var(--dim-depth)}
+nav.toc a[href="#sec-5"]::before{background:var(--dim-range)}
+
+/* 開場與標題階層 */
+body{font-variant-numeric:tabular-nums;line-break:strict}
+header.hero{padding:clamp(40px,7vw,84px) 0 12px}
+.eyebrow{letter-spacing:.18em;font-size:12.5px;margin-bottom:14px}
+p.lede{text-wrap:balance}
+.byline{font-family:var(--mono);font-size:12.5px;letter-spacing:.02em}
+.nowrap-date{white-space:nowrap}
+article{counter-reset:sec}
+article h2{counter-increment:sec}
+article h2::before{content:counter(sec,decimal-leading-zero);display:block;font:600 12px/1 var(--mono);letter-spacing:.14em;color:var(--accent-ink);margin-bottom:8px}
+#sec-3::before{color:var(--dim-alt)}
+#sec-4::before{color:var(--dim-depth)}
+#sec-5::before{color:var(--dim-range)}
+@media (max-width:640px){h1,h2{text-wrap:pretty}}
+
+/* 製作聲明：保留在原位，視覺降為註記，把強調樣式留給正文的重點引言 */
+article > aside.note:first-of-type{background:transparent;border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:0 0 12px;font-size:14px;color:var(--muted)}
+article > aside.note:first-of-type p{margin:0}
+article > aside.note:first-of-type + p{font-size:14.5px;color:var(--muted);padding-bottom:22px;margin-bottom:26px;border-bottom:1px solid var(--line)}
+
+/* 連結與時間戳 */
+article a{text-decoration-thickness:1px;text-underline-offset:.24em;text-decoration-color:color-mix(in srgb,var(--link) 45%,transparent);transition:text-decoration-color .18s ease,background-color .18s ease}
+article a:hover{text-decoration-color:var(--link)}
+a.ts-pill{display:inline;padding:1px 7px;margin:0;border-radius:999px;background:color-mix(in srgb,var(--link) 11%,transparent);font:600 .8em/1.6 var(--mono);text-decoration:none;white-space:nowrap}
+a.ts-pill:hover{background:color-mix(in srgb,var(--link) 22%,transparent)}
+ul.sources li{margin:.6em 0}
+
+/* 圖：細框、封面與內文圖同寬、放大提示、滑過微浮起 */
+figure img{border:1px solid color-mix(in srgb,var(--line) 85%,transparent);transition:translate .28s cubic-bezier(.22,1,.36,1),box-shadow .28s ease}
+@media (min-width:920px){
+  figure.hero-figure{max-width:none;width:min(860px,calc(100vw - 48px));margin-left:calc((100% - min(860px,100vw - 48px)) / 2)}
+}
+figure picture{display:block;position:relative}
+@media (hover:hover){
+  figure img:hover{translate:0 -2px;box-shadow:0 12px 32px rgba(40,30,10,.14)}
+  figure picture::after{content:"放大 ⤢";position:absolute;right:12px;top:12px;padding:3px 10px;border-radius:999px;font-size:12px;line-height:1.5;background:color-mix(in srgb,var(--ink) 78%,transparent);color:var(--bg);opacity:0;pointer-events:none;transition:opacity .2s ease}
+  figure:hover picture::after,figure:focus-within picture::after{opacity:.92}
+}
+@media (hover:none){figure figcaption::after{content:"（點圖可放大）";white-space:nowrap}}
+html.js-reveal figure.section-figure:not(.is-in){opacity:0;translate:0 14px}
+html.js-reveal figure.section-figure{transition:opacity .6s ease,translate .6s cubic-bezier(.22,1,.36,1)}
+
+/* 深色模式：示意圖原本是整塊米白，改為反相後轉回色相，保留赭紅、藍、綠 */
+@media (prefers-color-scheme: dark){
+  figure img[src$=".svg"],.lightbox img[src$=".svg"]{filter:invert(.9) hue-rotate(180deg) saturate(1.15);background:#e6e2da;box-shadow:none;border-color:transparent}
+  figure img[src$=".png"],figure img[src$=".webp"],.lightbox img[src$=".png"],.lightbox img[src$=".webp"]{filter:brightness(.86) contrast(1.04)}
+  figure img:hover{box-shadow:none}
+}
+
+/* 摘要卡片：拉開內距，內層不再疊陰影；修正手機版卡片標題多出的頂線 */
+section.summary-card{padding:20px 24px 22px;border-radius:16px;box-shadow:none}
+section.summary-card h2{border-top:0;padding-top:0;margin-top:0}
+section.summary-card .table-scroll{border-radius:10px;border-color:color-mix(in srgb,var(--card-line) 70%,transparent)}
+section.summary-card figure img{box-shadow:none;border-radius:10px;border-color:color-mix(in srgb,var(--card-line) 65%,transparent)}
+@media (max-width:640px){section.summary-card{padding:16px}}
+
+/* 表格第一欄要有層級（模板的 .k 樣式沒有對到這頁的 class） */
+.table-scroll td:first-child{font-weight:700;color:var(--accent-ink)}
+@media (max-width:640px){
+  .table-scroll td:first-child{font-size:16px;padding-bottom:6px;margin-bottom:6px;border-bottom:1px dashed var(--line)}
+  .table-scroll td:first-child::before{display:none}
+  .table-scroll td + td{padding:3px 0}
+}
+
+/* 導覽：閱讀進度、目前章節、手機邊緣淡出與觸控高度、寬螢幕改左側目錄 */
+nav.toc::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:var(--read-progress,0%);background:var(--accent);pointer-events:none}
+nav.toc a{transition:background-color .18s ease,color .18s ease}
+nav.toc a[aria-current="location"]{background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent-ink);font-weight:700}
+@media (max-width:899px){
+  nav.toc ul{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 14px,#000 calc(100% - 40px),transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 14px,#000 calc(100% - 40px),transparent 100%);padding-right:36px;min-height:56px}
+  nav.toc a{display:inline-flex;align-items:center;min-height:44px;padding:0 13px}
+}
+@media (min-width:900px) and (max-width:1339px){nav.toc ul{justify-content:center}}
+@media (min-width:1340px){
+  nav.toc{position:fixed;top:104px;left:28px;width:176px;background:transparent;backdrop-filter:none;border-bottom:0}
+  nav.toc::after{position:fixed;top:0;left:0;bottom:auto;height:3px}
+  nav.toc ul{flex-direction:column;align-items:stretch;gap:2px;padding:0 0 0 12px;border-left:1px solid var(--line);overflow-x:hidden;overflow-y:auto;max-height:calc(100vh - 128px);min-height:0;white-space:normal;scrollbar-width:thin}
+  nav.toc a{display:block;padding:6px 10px;border-radius:6px;font-size:13.5px;min-height:32px}
+  h2{scroll-margin-top:28px}
+}
+
+/* 放大檢視：淡入、圖說、前後張 */
+.lightbox{display:flex;flex-direction:column;gap:12px;opacity:0;visibility:hidden;pointer-events:none;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);background:rgba(16,15,13,.92);transition:opacity .22s ease,visibility 0s linear .22s}
+.lightbox.is-open{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .22s ease,visibility 0s}
+.lightbox{padding-top:68px}
+.lightbox img{max-height:min(76vh,calc(100vh - 200px));scale:.97;transition:scale .26s cubic-bezier(.22,1,.36,1)}
+.lightbox.is-open img{scale:1}
+.lightbox-cap{max-width:720px;margin:0;color:#e5e0d5;font-size:14px;line-height:1.55;text-align:center}
+.lightbox-nav{display:flex;align-items:center;gap:14px;color:#c7c1b5;font:13px/1 var(--mono)}
+.lightbox .lightbox-nav button{position:static;min-width:44px;min-height:44px;padding:0 14px;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.24);font-size:14px}
+.lightbox .lightbox-nav button:hover{background:rgba(255,255,255,.26)}
+
+/* 「可以馬上試的事」：可勾選的清單，記錄只存在讀者自己的瀏覽器 */
+ol.action-list{list-style:none;padding-left:0}
+ol.action-list li{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;margin:10px 0;background:var(--surface);border:1px solid var(--line);border-radius:10px;transition:border-color .2s ease,opacity .2s ease}
+ol.action-list li.is-done{color:var(--muted);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+ol.action-list input[type="checkbox"]{width:22px;height:22px;margin:3px 0 0;flex:0 0 auto;accent-color:var(--accent);cursor:pointer}
+ol.action-list label{cursor:pointer;flex:1 1 auto;min-width:0}
+p.action-status{margin:-2px 0 1.4em;font-size:13.5px;color:var(--muted)}
+
+/* 浮動工具列：往回捲時才出現，避免遮住正在讀的內文 */
+.float-dock{position:fixed;right:18px;bottom:18px;z-index:90;display:flex;gap:4px;align-items:center;padding:5px;border-radius:999px;background:color-mix(in srgb,var(--surface) 92%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--line);box-shadow:var(--shadow);opacity:0;visibility:hidden;translate:0 10px;transition:opacity .2s ease,visibility .2s ease,translate .2s ease}
+.float-dock.is-shown{opacity:1;visibility:visible;translate:0 0}
+.float-dock a,.float-dock button{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 13px;border:0;border-radius:999px;background:transparent;color:var(--ink);font:inherit;font-size:13.5px;text-decoration:none;cursor:pointer;transition:background-color .18s ease}
+.float-dock a:hover,.float-dock button:hover{background:var(--note)}
+@media (max-width:640px){.float-dock{right:12px;bottom:12px}.float-dock a{padding:0 10px;font-size:13px}}
+
+/* 頁尾收束 */
+footer{margin-top:72px;padding:20px 0 0;border-top:2px solid var(--accent)}
 
 </style>
 </head>
@@ -264,6 +394,279 @@ footer{max-width:720px;margin:64px auto 0;padding-top:16px;border-top:1px solid 
     if(e.key==='Tab'){e.preventDefault();btn.focus();}
   });
 })();
+</script>
+<script data-polish>
+/* 2026-11-28 依 agy Gemini 4 Neon 審查改一輪：只加互動，不改文章內容。不載入任何外部資源。 */
+(function(){
+  var doc = document.documentElement;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* 1. 導覽：閱讀進度與目前章節 */
+  var nav = document.querySelector('nav.toc');
+  var navList = nav && nav.querySelector('ul');
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a[href^="#"]'));
+  var heads = links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); });
+  var activeIdx = -1, lastY = window.scrollY, ticking = false, dock = null, dockTimer = 0;
+
+  function setActive(i){
+    if(i === activeIdx) return;
+    activeIdx = i;
+    links.forEach(function(a, k){
+      if(k === i){
+        a.setAttribute('aria-current', 'location');
+        if(navList && navList.scrollWidth > navList.clientWidth + 2){
+          navList.scrollTo({ left: a.offsetLeft - (navList.clientWidth - a.offsetWidth) / 2, behavior: reduce ? 'auto' : 'smooth' });
+        } else if(navList && navList.scrollHeight > navList.clientHeight + 2){
+          var ar = a.getBoundingClientRect(), lr = navList.getBoundingClientRect();
+          navList.scrollTo({ top: navList.scrollTop + (ar.top - lr.top) - (navList.clientHeight - ar.height) / 2, behavior: reduce ? 'auto' : 'smooth' });
+        }
+      } else {
+        a.removeAttribute('aria-current');
+      }
+    });
+  }
+  function onScroll(){
+    ticking = false;
+    var y = window.scrollY;
+    var max = Math.max(1, doc.scrollHeight - window.innerHeight);
+    if(nav) nav.style.setProperty('--read-progress', Math.min(100, Math.max(0, y / max * 100)).toFixed(2) + '%');
+    var cur = -1;
+    for(var i = 0; i < heads.length; i++){
+      if(heads[i] && heads[i].getBoundingClientRect().top <= 140) cur = i;
+    }
+    setActive(cur);
+    if(dock){
+      var up = y < lastY - 4, down = y > lastY + 4;
+      if(y < 700 || down) dock.classList.remove('is-shown');
+      else if(up){
+        dock.classList.add('is-shown');
+        window.clearTimeout(dockTimer);
+        dockTimer = window.setTimeout(function(){
+          if(!dock.matches(':hover') && !dock.contains(document.activeElement)) dock.classList.remove('is-shown');
+        }, 3200);
+      }
+    }
+    lastY = y;
+  }
+  function requestTick(){ if(!ticking){ ticking = true; window.requestAnimationFrame(onScroll); } }
+  window.addEventListener('scroll', requestTick, { passive: true });
+  window.addEventListener('resize', requestTick, { passive: true });
+
+  /* 2. 時間戳做成小膠囊；日期不折行 */
+  Array.prototype.forEach.call(document.querySelectorAll('article a[href*="youtube.com/watch"]'), function(a){
+    if(/^\d{1,2}:\d{2}(?::\d{2})?$/.test(a.textContent.trim())) a.classList.add('ts-pill');
+  });
+  (function(){
+    var scope = document.querySelector('.page');
+    if(!scope || !document.createTreeWalker) return;
+    var re = /(\d{4}-\d{2}(?:-\d{2})?)/;
+    var walker = document.createTreeWalker(scope, NodeFilter.SHOW_TEXT, null);
+    var nodes = [], n;
+    while((n = walker.nextNode())){
+      var par = n.parentElement;
+      if(par && !par.closest('script,style,code,svg,.nowrap-date') && re.test(n.nodeValue)) nodes.push(n);
+    }
+    nodes.forEach(function(node){
+      var frag = document.createDocumentFragment();
+      node.nodeValue.split(re).forEach(function(part){
+        if(/^\d{4}-\d{2}(?:-\d{2})?$/.test(part)){
+          var s = document.createElement('span');
+          s.className = 'nowrap-date';
+          s.textContent = part;
+          frag.appendChild(s);
+        } else if(part){
+          frag.appendChild(document.createTextNode(part));
+        }
+      });
+      node.parentNode.replaceChild(frag, node);
+    });
+  })();
+
+  /* 3. 放大檢視：圖說、前後張、鎖住背景捲動 */
+  (function(){
+    var box = document.getElementById('lightbox');
+    if(!box) return;
+    var big = box.querySelector('img');
+    var closeBtn = box.querySelector('button');
+    var imgs = Array.prototype.slice.call(document.querySelectorAll('figure img'));
+    var page = document.querySelector('.page');
+    var idx = -1;
+    if(closeBtn && window.matchMedia && window.matchMedia('(pointer: coarse)').matches) closeBtn.textContent = '關閉';
+    var cap = document.createElement('p');
+    cap.className = 'lightbox-cap';
+    var bar = document.createElement('div');
+    bar.className = 'lightbox-nav';
+    function mk(dir, label, text){
+      var b = document.createElement('button');
+      b.type = 'button'; b.setAttribute('data-dir', dir); b.setAttribute('aria-label', label); b.textContent = text;
+      return b;
+    }
+    var count = document.createElement('span');
+    bar.appendChild(mk('-1', '上一張圖', '←'));
+    bar.appendChild(count);
+    bar.appendChild(mk('1', '下一張圖', '→'));
+    box.appendChild(cap);
+    box.appendChild(bar);
+
+    function show(i){
+      if(!imgs.length) return;
+      idx = (i + imgs.length) % imgs.length;
+      var el = imgs[idx];
+      big.src = el.currentSrc || el.src;
+      big.alt = el.alt;
+      var fig = el.closest('figure');
+      var fc = fig && fig.querySelector('figcaption');
+      cap.textContent = fc ? fc.textContent : '';
+      count.textContent = (idx + 1) + ' / ' + imgs.length;
+    }
+    function remember(e){
+      var i = imgs.indexOf(e.target);
+      if(i === -1) return;
+      if(e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ') return;
+      window.setTimeout(function(){ if(box.classList.contains('is-open')) show(i); }, 0);
+    }
+    document.addEventListener('click', remember, true);
+    document.addEventListener('keydown', remember, true);
+    bar.addEventListener('click', function(e){
+      var b = e.target.closest ? e.target.closest('button[data-dir]') : null;
+      if(b){ e.stopPropagation(); show(idx + Number(b.getAttribute('data-dir'))); }
+    });
+    document.addEventListener('keydown', function(e){
+      if(!box.classList.contains('is-open')) return;
+      if(e.key === 'ArrowRight') show(idx + 1);
+      if(e.key === 'ArrowLeft') show(idx - 1);
+    });
+    /* Tab 在關閉、上一張、下一張三個按鈕之間循環（原本的處理只會回到關閉鈕） */
+    document.addEventListener('keydown', function(e){
+      if(e.key !== 'Tab' || !box.classList.contains('is-open')) return;
+      var f = Array.prototype.slice.call(box.querySelectorAll('button'));
+      if(!f.length) return;
+      var k = f.indexOf(document.activeElement);
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      f[(k + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus();
+    }, true);
+    if(window.MutationObserver){
+      var wasOpen = false;
+      new MutationObserver(function(){
+        var open = box.classList.contains('is-open');
+        if(open === wasOpen) return;
+        wasOpen = open;
+        doc.style.overflow = open ? 'hidden' : '';
+        if(page) page.inert = open;
+        if(nav) nav.inert = open;
+        if(open){
+          window.requestAnimationFrame(function(){ if(box.classList.contains('is-open') && closeBtn) closeBtn.focus(); });
+        } else if(idx > -1 && imgs[idx]){
+          var ae = document.activeElement;
+          if(!ae || ae === document.body || box.contains(ae)){
+            try { imgs[idx].focus({ preventScroll: true }); } catch(e){}
+          }
+        }
+      }).observe(box, { attributes: true, attributeFilter: ['class'] });
+    }
+  })();
+
+  /* 4. 「可以馬上試的事」做成可勾選清單（記錄只存在這個瀏覽器） */
+  (function(){
+    var h = document.getElementById('sec-8');
+    if(!h) return;
+    var list = null, el = h.nextElementSibling;
+    while(el && el.tagName !== 'H2'){
+      if(el.matches && el.matches('ol.takeaways')){ list = el; break; }
+      el = el.nextElementSibling;
+    }
+    if(!list) return;
+    var key = 'felix-be-more-ambitious-actions-v1', saved = {};
+    try { saved = JSON.parse(window.localStorage.getItem(key) || '{}') || {}; } catch(e){ saved = {}; }
+    var items = Array.prototype.slice.call(list.children);
+    var status = document.createElement('p');
+    status.className = 'action-status';
+    status.setAttribute('aria-live', 'polite');
+    function refresh(){
+      var done = items.filter(function(li){ return li.classList.contains('is-done'); }).length;
+      status.textContent = '已勾 ' + done + ' / ' + items.length + '。勾選記錄只存在這台裝置的瀏覽器，不會上傳。';
+    }
+    list.classList.add('action-list');
+    items.forEach(function(li, i){
+      var cb = document.createElement('input');
+      cb.type = 'checkbox';
+      cb.id = 'act-' + i;
+      cb.checked = !!saved[i];
+      var label = document.createElement('label');
+      label.htmlFor = cb.id;
+      while(li.firstChild) label.appendChild(li.firstChild);
+      li.appendChild(cb);
+      li.appendChild(label);
+      if(cb.checked) li.classList.add('is-done');
+      cb.addEventListener('change', function(){
+        saved[i] = cb.checked;
+        li.classList.toggle('is-done', cb.checked);
+        try { window.localStorage.setItem(key, JSON.stringify(saved)); } catch(e){}
+        refresh();
+      });
+    });
+    list.parentNode.insertBefore(status, list.nextSibling);
+    refresh();
+  })();
+
+  /* 5. 浮動工具列：播放器、譯本、回到頂部 */
+  (function(){
+    dock = document.createElement('div');
+    dock.className = 'float-dock';
+    dock.setAttribute('role', 'group');
+    dock.setAttribute('aria-label', '閱讀工具');
+    function link(href, text, title){
+      var a = document.createElement('a');
+      a.href = href; a.textContent = text; a.title = title;
+      return a;
+    }
+    dock.appendChild(link('player.html', '播放器', '中英雙語字幕同步播放器'));
+    dock.appendChild(link('translation-zh.html', '譯本', '全文繁中譯本'));
+    var top = document.createElement('button');
+    top.type = 'button';
+    top.setAttribute('aria-label', '回到頂部');
+    top.textContent = '↑';
+    top.addEventListener('click', function(){ window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }); });
+    dock.appendChild(top);
+    document.body.appendChild(dock);
+    dock.addEventListener('focusin', function(){ dock.classList.add('is-shown'); });
+  })();
+
+  /* 6. 表格只在真的會左右捲動時才標示可捲動 */
+  function syncTables(){
+    Array.prototype.forEach.call(document.querySelectorAll('.table-scroll'), function(t){
+      if(t.scrollWidth > t.clientWidth + 2){
+        t.setAttribute('tabindex', '0');
+        t.setAttribute('aria-label', '表格（可左右捲動）');
+      } else {
+        t.removeAttribute('tabindex');
+        t.setAttribute('aria-label', '表格');
+      }
+    });
+  }
+  syncTables();
+  window.addEventListener('resize', syncTables, { passive: true });
+
+  /* 7. 內文圖進場（沒有 IntersectionObserver 或偏好減少動態時不啟用） */
+  if(!reduce && 'IntersectionObserver' in window){
+    var figs = Array.prototype.slice.call(document.querySelectorAll('figure.section-figure'));
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('is-in'); io.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0 });
+    doc.classList.add('js-reveal');
+    figs.forEach(function(f){
+      if(f.getBoundingClientRect().top < window.innerHeight) f.classList.add('is-in');
+      else io.observe(f);
+    });
+    window.addEventListener('beforeprint', function(){ figs.forEach(function(f){ f.classList.add('is-in'); }); });
+  }
+
+  onScroll();
+})();
+
 </script>
 </body>
 </html>
